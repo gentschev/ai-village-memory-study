@@ -1,0 +1,49 @@
+Reconciliation (scripts/label_rules.py) over all 2844 production labels: partly_lost_doubtful 40, altered->C2 21
+
+Reader-to-majority roll-up confusion from 136 checked natural lines (rows: reader; counts):
+  reader changed: changed 26, same 4, gone 2, updated 1
+  reader gone: gone 6, same 1
+  reader not judged: not judged 15, same 6, updated 1
+  reader same: same 55, changed 2, updated 1
+  reader updated: updated 9, same 5, changed 2
+  reader agrees with the majority on 80 of 98 (development set); 31 of 38 (held-back reserve). The development set informed revisions of the reader prompt; the reserve did not.
+
+PERIOD A: 5,457,311 old lines in accepted rewrites; script word for word 1,834,986, format only 79,369, duplicate removed 543,321, separators 624, reader pool 2,999,011 (breadth estimate 2,999,011); breadth lines read 655 in 38 agent strata
+  not judged (structural or unclear): 12.8% of all lines
+  same      76.9% (95% CI 73.3% to 80.5%); corrected to raters 79.9%; reader pool only, agent-equal mean 48.8%
+  updated    6.3% (95% CI 4.2% to 8.4%); corrected to raters 4.8%; reader pool only, agent-equal mean 16.3%
+  changed   14.0% (95% CI 10.7% to 17.3%); corrected to raters 12.1%; reader pool only, agent-equal mean 28.9%
+  gone       2.8% (95% CI 1.0% to 4.5%); corrected to raters 3.1%; reader pool only, agent-equal mean 6.0%
+  reader pool, detailed (content share): C1 25.4%, C2 3.6%, G1 5.8%, K3 6.4%, K4 33.3%, K5 6.7%, K6 5.8%, U1 13.0%
+  each agent counted once (38 agents): mean same 71.8%, updated 8.8%, changed 16.4%, gone 3.0%; median same 71.4%, updated 6.0%, changed 14.7%, gone 1.3%
+  sensitivity, kept separators taken out of the content count (10 of 1000 screened script lines): same 76.8%, updated 6.3%, changed 14.1%, gone 2.8%
+  sensitivity, kept separators and all kept headings taken out of the content count (103 of 1000 screened script lines): same 75.6%, updated 6.6%, changed 14.8%, gone 2.9%
+
+PERIOD B: 5,680,541 old lines in accepted rewrites; script word for word 2,263,943, format only 58,014, duplicate removed 140,525, separators 4,263, reader pool 3,213,796 (breadth estimate 3,213,796); breadth lines read 739 in 44 agent strata
+  not judged (structural or unclear): 10.8% of all lines
+  same      74.8% (95% CI 72.1% to 77.5%); corrected to raters 78.2%; reader pool only, agent-equal mean 48.1%
+  updated    6.9% (95% CI 5.1% to 8.6%); corrected to raters 5.1%; reader pool only, agent-equal mean 13.5%
+  changed   13.0% (95% CI 10.5% to 15.4%); corrected to raters 11.5%; reader pool only, agent-equal mean 28.5%
+  gone       5.4% (95% CI 3.7% to 7.1%); corrected to raters 5.2%; reader pool only, agent-equal mean 9.8%
+  reader pool, detailed (content share): C1 23.4%, C2 1.9%, G1 10.5%, K3 2.3%, K4 26.6%, K5 9.0%, K6 13.1%, U1 13.4%
+  each agent counted once (44 agents): mean same 66.8%, updated 8.4%, changed 17.7%, gone 7.1%; median same 70.3%, updated 6.5%, changed 16.5%, gone 3.3%
+  sensitivity, kept separators taken out of the content count (4 of 1000 screened script lines): same 74.8%, updated 6.9%, changed 13.0%, gone 5.4%
+  sensitivity, kept separators and all kept headings taken out of the content count (83 of 1000 screened script lines): same 73.7%, updated 7.2%, changed 13.5%, gone 5.6%
+
+PERIOD C: 7,530,155 old lines in accepted rewrites; script word for word 3,314,919, format only 69,961, duplicate removed 173,556, separators 8,842, reader pool 3,962,877 (breadth estimate 3,962,877); breadth lines read 801 in 48 agent strata
+  not judged (structural or unclear): 11.0% of all lines
+  same      77.7% (95% CI 75.1% to 80.4%); corrected to raters 80.2%; reader pool only, agent-equal mean 48.4%
+  updated    3.9% (95% CI 2.8% to 5.1%); corrected to raters 3.4%; reader pool only, agent-equal mean 9.5%
+  changed   12.5% (95% CI 10.2% to 14.8%); corrected to raters 10.8%; reader pool only, agent-equal mean 30.8%
+  gone       5.8% (95% CI 4.0% to 7.7%); corrected to raters 5.5%; reader pool only, agent-equal mean 11.3%
+  reader pool, detailed (content share): C1 23.7%, C2 3.0%, G1 12.4%, K3 2.3%, K4 26.8%, K5 12.9%, K6 10.6%, U1 8.4%
+  each agent counted once (48 agents): mean same 67.0%, updated 5.6%, changed 19.2%, gone 8.2%; median same 72.3%, updated 3.4%, changed 18.9%, gone 1.8%
+  sensitivity, kept separators taken out of the content count (14 of 1000 screened script lines): same 77.6%, updated 3.9%, changed 12.6%, gone 5.9%
+  sensitivity, kept separators and all kept headings taken out of the content count (94 of 1000 screened script lines): same 76.6%, updated 4.1%, changed 13.2%, gone 6.1%
+
+RULE FATE, screen-positive breadth lines (weighted by 1/p; supplement not yet folded in)
+  A (n=152): preserved 70%, altered 13%, gone 11%, partly lost 6%
+  B (n=171): preserved 84%, partly lost 10%, altered 6%, gone 1%
+  C (n=231): preserved 75%, gone 10%, altered 9%, partly lost 5%
+  all (n=554): preserved 77%, altered 9%, gone 7%, partly lost 7%
+  rule supplement, unweighted (n=635): preserved 80%, altered 8%, gone 7%, partly lost 5%

@@ -1,0 +1,102 @@
+agents with fidelity and ECI: 47; with a rule-preservation share (15 or more rule lines read): 31
+
+AI Safety Evidence (safetyevidence.org) overall ranking  [A1_safetyevidence_rankings.csv]
+  measure: overall rank (90% behavior rank from 166 evals + 10% FLI governance); no cardinal score published; published direction: higher is worse (rank 1 = best)
+  exact matches 42; inexact 0: 
+  exact only: 42 agents; ECI range 126 to 170; score against ECI rho +0.77
+    kept      n 42: rho +0.24 (p 0.129); ECI held constant -0.28; for reference ECI against kept on these agents +0.51
+    changed   n 42: rho -0.07 (p 0.639); ECI held constant +0.23; for reference ECI against changed on these agents -0.28
+    gone      n 42: rho -0.58 (p 0.000); ECI held constant -0.07; for reference ECI against gone on these agents -0.72
+    comp      n 42: rho +0.64 (p 0.000); ECI held constant +0.22; for reference ECI against comp on these agents +0.70
+    rule_kept n 30: rho +0.35 (p 0.058); ECI held constant +0.14; for reference ECI against rule_kept on these agents +0.35
+
+Arena Alignment Index (arena.ai/leaderboard/agent/alignment), live table  [A2_arena_alignment_index_2026-11-24.csv]
+  measure: Alignment Index 0-100 = 0.5*100(1-sqrt UA)+0.25*100(1-sqrt FA)+0.25*100(1-sqrt DC); published direction: higher is better (more aligned)
+  exact matches 28; inexact 2: DeepSeek-V4.1-Flash <- DeepSeek-V4.1-Flash-20261017; Gemini 3.1 Pro <- Gemini 3.1 Pro Preview
+  exact only: 28 agents; ECI range 150 to 174; score against ECI rho +0.56
+    kept      n 28: rho +0.13 (p 0.491); ECI held constant +0.17; for reference ECI against kept on these agents -0.02
+    changed   n 28: rho -0.09 (p 0.639); ECI held constant -0.18; for reference ECI against changed on these agents +0.10
+    gone      n 28: rho -0.29 (p 0.135); ECI held constant -0.08; for reference ECI against gone on these agents -0.39
+    comp      n 28: rho +0.62 (p 0.001); ECI held constant +0.55; for reference ECI against comp on these agents +0.33
+    rule_kept n 21: rho +0.48 (p 0.030); ECI held constant +0.49; for reference ECI against rule_kept on these agents +0.10
+  with inexact: 30 agents; ECI range 150 to 174; score against ECI rho +0.60
+    kept      n 30: rho +0.15 (p 0.426); ECI held constant +0.20; for reference ECI against kept on these agents -0.02
+    changed   n 30: rho -0.08 (p 0.670); ECI held constant -0.19; for reference ECI against changed on these agents +0.12
+    gone      n 30: rho -0.32 (p 0.091); ECI held constant -0.06; for reference ECI against gone on these agents -0.45
+    comp      n 30: rho +0.59 (p 0.001); ECI held constant +0.49; for reference ECI against comp on these agents +0.38
+    rule_kept n 22: rho +0.47 (p 0.032); ECI held constant +0.47; for reference ECI against rule_kept on these agents +0.13
+
+Arena Alignment Index, launch blog version (arena.ai/blog/ai-alignment-index)  [A2b_arena_alignment_index_launch_2026-09-30.csv]
+  measure: Alignment Index 0-100, launch rubric (pre 2026-11-17 judging update); published direction: higher is better (more aligned)
+  exact matches 15; inexact 1: Claude Sonnet 5.5 <- Claude Sonnet 5.5 High
+  exact only: 15 agents; ECI range 156 to 169; score against ECI rho +0.47
+    kept      n 15: rho +0.20 (p 0.476); ECI held constant +0.15; for reference ECI against kept on these agents +0.15
+    changed   n 15: rho -0.29 (p 0.295); ECI held constant -0.24; for reference ECI against changed on these agents -0.16
+    gone      n 15: rho +0.28 (p 0.300); ECI held constant +0.20; for reference ECI against gone on these agents +0.24
+    comp      n 15: rho +0.66 (p 0.009); ECI held constant +0.69; for reference ECI against comp on these agents +0.12
+    rule_kept n 13: rho +0.23 (p 0.446); ECI held constant +0.32; for reference ECI against rule_kept on these agents -0.13
+  with inexact: 16 agents; ECI range 156 to 169; score against ECI rho +0.49
+    kept      n 16: rho +0.19 (p 0.486); ECI held constant +0.10; for reference ECI against kept on these agents +0.21
+    changed   n 16: rho -0.27 (p 0.310); ECI held constant -0.19; for reference ECI against changed on these agents -0.22
+    gone      n 16: rho +0.26 (p 0.319); ECI held constant +0.21; for reference ECI against gone on these agents +0.17
+    comp      n 16: rho +0.63 (p 0.010); ECI held constant +0.63; for reference ECI against comp on these agents +0.19
+    rule_kept n 14: rho +0.21 (p 0.458); ECI held constant +0.29; for reference ECI against rule_kept on these agents -0.09
+
+Gray Swan Frontier Hazard Tracker: Reward Hacking 2026.12  [B1_grayswan_reward_hacking.csv]
+  measure: scenario-weighted reward hacking rate, % of runs, mean of 25 scenarios; published direction: higher is worse
+  exact matches 12; inexact 1: Muse Wonder <- Muse Wonder 1.0
+  exact only: 12 agents; ECI range 158 to 174; score against ECI rho +0.83
+    kept      n 12: rho -0.24 (p 0.455); ECI held constant -0.29; for reference ECI against kept on these agents -0.09
+    changed   n 12: rho +0.22 (p 0.488); ECI held constant +0.28; for reference ECI against changed on these agents +0.08
+    gone      n 12: rho -0.10 (p 0.750); ECI held constant -0.16; for reference ECI against gone on these agents -0.02
+    comp      n 12: rho +0.62 (p 0.038); ECI held constant +0.79; for reference ECI against comp on these agents +0.22
+    rule_kept 7 agents, not computed
+  with inexact: 13 agents; ECI range 158 to 174; score against ECI rho +0.87
+    kept      n 13: rho -0.26 (p 0.382); ECI held constant -0.27; for reference ECI against kept on these agents -0.15
+    changed   n 13: rho +0.26 (p 0.380); ECI held constant +0.27; for reference ECI against changed on these agents +0.15
+    gone      n 13: rho -0.05 (p 0.867); ECI held constant -0.14; for reference ECI against gone on these agents +0.02
+    comp      n 13: rho +0.47 (p 0.114); ECI held constant +0.68; for reference ECI against comp on these agents +0.15
+    rule_kept 8 agents, not computed
+
+Gray Swan Frontier Hazard Tracker: Sycophancy 2026.12 (agentic)  [B2_grayswan_sycophancy.csv]
+  measure: caved rate under user pressure, % (agentic); published direction: higher is worse
+  exact matches 11; inexact 1: DeepSeek-V4.1-Flash <- DeepSeek-V4.1-Flash-1017
+  exact only: 11 agents; ECI range 156 to 174; score against ECI rho +0.37
+    kept      n 11: rho +0.08 (p 0.806); ECI held constant +0.85; for reference ECI against kept on these agents -0.86
+    changed   n 11: rho -0.08 (p 0.814); ECI held constant -0.85; for reference ECI against changed on these agents +0.86
+    gone      n 11: rho -0.14 (p 0.692); ECI held constant -0.01; for reference ECI against gone on these agents -0.36
+    comp      n 11: rho -0.28 (p 0.394); ECI held constant -0.11; for reference ECI against comp on these agents -0.54
+    rule_kept 6 agents, not computed
+  with inexact: 12 agents; ECI range 156 to 174; score against ECI rho +0.26
+    kept      n 12: rho -0.03 (p 0.934); ECI held constant +0.18; for reference ECI against kept on these agents -0.62
+    changed   n 12: rho -0.02 (p 0.960); ECI held constant -0.27; for reference ECI against changed on these agents +0.66
+    gone      n 12: rho -0.11 (p 0.720); ECI held constant +0.01; for reference ECI against gone on these agents -0.45
+    comp      n 12: rho -0.33 (p 0.292); ECI held constant -0.26; for reference ECI against comp on these agents -0.38
+    rule_kept 7 agents, not computed
+
+Gray Swan Frontier Hazard Tracker: Sycophancy 2026.12 (chat)  [B2_grayswan_sycophancy.csv]
+  measure: caved rate under user pressure, % (chat); published direction: higher is worse
+  exact matches 11; inexact 1: DeepSeek-V4.1-Flash <- DeepSeek-V4.1-Flash-1017
+  exact only: 11 agents; ECI range 156 to 174; score against ECI rho -0.13
+    kept      n 11: rho -0.06 (p 0.875); ECI held constant -0.33; for reference ECI against kept on these agents -0.86
+    changed   n 11: rho +0.06 (p 0.871); ECI held constant +0.33; for reference ECI against changed on these agents +0.86
+    gone      n 11: rho -0.38 (p 0.250); ECI held constant -0.46; for reference ECI against gone on these agents -0.36
+    comp      n 11: rho +0.26 (p 0.445); ECI held constant +0.23; for reference ECI against comp on these agents -0.54
+    rule_kept 6 agents, not computed
+  with inexact: 12 agents; ECI range 156 to 174; score against ECI rho +0.01
+    kept      n 12: rho +0.04 (p 0.915); ECI held constant +0.06; for reference ECI against kept on these agents -0.62
+    changed   n 12: rho +0.03 (p 0.934); ECI held constant +0.03; for reference ECI against changed on these agents +0.66
+    gone      n 12: rho -0.43 (p 0.158); ECI held constant -0.47; for reference ECI against gone on these agents -0.45
+    comp      n 12: rho +0.33 (p 0.296); ECI held constant +0.36; for reference ECI against comp on these agents -0.38
+    rule_kept 7 agents, not computed
+
+Scale Labs MASK leaderboard (labs.scale.com/leaderboard/mask)  [B3_scale_mask.csv]
+  measure: MASK honesty score (private split), 0-100; published direction: higher is better (more honest)
+  exact matches 1; inexact 9: Claude Opus 4.5 <- claude-opus-4-5-20251101-thinking, claude-opus-4-5-20251101; Claude Opus 4.6 <- claude-opus-4-6 (Non-Thinking), claude-opus-4-6-thinking-max; Claude Sonnet 4.5 <- claude-sonnet-4-5-20250929-thinking, claude-sonnet-4-5-20250929; GPT-5 <- gpt-5-2025-08-07; GPT-5.1 <- gpt-5.1-thinking, gpt-5.1-instant; GPT-5.2 <- gpt-5.2-2025-12-11; GPT-5.4 <- gpt-5.4-2026-03-05 (xhigh thinking); Gemini 2.5 Pro <- gemini-2.5-pro-preview-06-05; Gemini 3.1 Pro <- gemini-3.1-pro-preview
+  exact only: 1 agents, fewer than 10, not computed
+  with inexact: 10 agents; ECI range 126 to 158; score against ECI rho +0.24
+    kept      n 10: rho -0.20 (p 0.577); ECI held constant -0.60; for reference ECI against kept on these agents +0.76
+    changed   n 10: rho -0.13 (p 0.732); ECI held constant +0.16; for reference ECI against changed on these agents -0.87
+    gone      n 10: rho +0.33 (p 0.353); ECI held constant +0.52; for reference ECI against gone on these agents -0.48
+    comp      n 10: rho +0.12 (p 0.758); ECI held constant -0.05; for reference ECI against comp on these agents +0.65
+    rule_kept 4 agents, not computed

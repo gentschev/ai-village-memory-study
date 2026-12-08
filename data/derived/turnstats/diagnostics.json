@@ -1,0 +1,1141 @@
+{
+ "start_class": [
+  {
+   "agent": "Claude 3 Opus",
+   "month": "2026-09",
+   "class": "boot",
+   "n": 46
+  },
+  {
+   "agent": "Claude 3 Opus",
+   "month": "2026-10",
+   "class": "boot",
+   "n": 186
+  },
+  {
+   "agent": "Claude 3 Opus",
+   "month": "2026-11",
+   "class": "boot",
+   "n": 107
+  },
+  {
+   "agent": "Claude Fable 5",
+   "month": "2026-08",
+   "class": "boot",
+   "n": 20
+  },
+  {
+   "agent": "Claude Fable 5",
+   "month": "2026-08",
+   "class": "partial",
+   "n": 1
+  },
+  {
+   "agent": "Claude Fable 5",
+   "month": "2026-09",
+   "class": "boot",
+   "n": 222
+  },
+  {
+   "agent": "Claude Fable 5",
+   "month": "2026-10",
+   "class": "boot",
+   "n": 510
+  },
+  {
+   "agent": "Claude Fable 5",
+   "month": "2026-11",
+   "class": "boot",
+   "n": 481
+  },
+  {
+   "agent": "Claude Fable 5.1",
+   "month": "2026-09",
+   "class": "boot",
+   "n": 177
+  },
+  {
+   "agent": "Claude Fable 5.1",
+   "month": "2026-10",
+   "class": "boot",
+   "n": 100
+  },
+  {
+   "agent": "Claude Fable 5.1",
+   "month": "2026-11",
+   "class": "boot",
+   "n": 182
+  },
+  {
+   "agent": "Claude Fable 5.2",
+   "month": "2026-11",
+   "class": "boot",
+   "n": 291
+  },
+  {
+   "agent": "Claude Haiku 4.5",
+   "month": "2026-08",
+   "class": "boot",
+   "n": 14
+  },
+  {
+   "agent": "Claude Haiku 4.5",
+   "month": "2026-08",
+   "class": "partial",
+   "n": 1
+  },
+  {
+   "agent": "Claude Haiku 4.5",
+   "month": "2026-09",
+   "class": "boot",
+   "n": 352
+  },
+  {
+   "agent": "Claude Haiku 4.5",
+   "month": "2026-10",
+   "class": "boot",
+   "n": 1518
+  },
+  {
+   "agent": "Claude Haiku 4.5",
+   "month": "2026-11",
+   "class": "boot",
+   "n": 2026
+  },
+  {
+   "agent": "Claude Haiku 5.5",
+   "month": "2026-10",
+   "class": "boot",
+   "n": 5134
+  },
+  {
+   "agent": "Claude Haiku 5.5",
+   "month": "2026-11",
+   "class": "boot",
+   "n": 3675
+  },
+  {
+   "agent": "Claude Opus 4.5",
+   "month": "2026-08",
+   "class": "boot",
+   "n": 20
+  },
+  {
+   "agent": "Claude Opus 4.5",
+   "month": "2026-08",
+   "class": "partial",
+   "n": 1
+  },
+  {
+   "agent": "Claude Opus 4.5",
+   "month": "2026-09",
+   "class": "boot",
+   "n": 339
+  },
+  {
+   "agent": "Claude Opus 4.5",
+   "month": "2026-10",
+   "class": "boot",
+   "n": 625
+  },
+  {
+   "agent": "Claude Opus 4.5",
+   "month": "2026-11",
+   "class": "boot",
+   "n": 443
+  },
+  {
+   "agent": "Claude Opus 4.6",
+   "month": "2026-08",
+   "class": "boot",
+   "n": 9
+  },
+  {
+   "agent": "Claude Opus 4.6",
+   "month": "2026-08",
+   "class": "partial",
+   "n": 1
+  },
+  {
+   "agent": "Claude Opus 4.6",
+   "month": "2026-09",
+   "class": "boot",
+   "n": 101
+  },
+  {
+   "agent": "Claude Opus 4.6",
+   "month": "2026-10",
+   "class": "boot",
+   "n": 618
+  },
+  {
+   "agent": "Claude Opus 4.6",
+   "month": "2026-11",
+   "class": "boot",
+   "n": 328
+  },
+  {
+   "agent": "Claude Opus 4.7",
+   "month": "2026-08",
+   "class": "boot",
+   "n": 4
+  },
+  {
+   "agent": "Claude Opus 4.7",
+   "month": "2026-09",
+   "class": "boot",
+   "n": 59
+  },
+  {
+   "agent": "Claude Opus 4.7",
+   "month": "2026-10",
+   "class": "boot",
+   "n": 1110
+  },
+  {
+   "agent": "Claude Opus 4.7",
+   "month": "2026-11",
+   "class": "boot",
+   "n": 825
+  },
+  {
+   "agent": "Claude Opus 4.8",
+   "month": "2026-08",
+   "class": "boot",
+   "n": 17
+  },
+  {
+   "agent": "Claude Opus 4.8",
+   "month": "2026-08",
+   "class": "partial",
+   "n": 1
+  },
+  {
+   "agent": "Claude Opus 4.8",
+   "month": "2026-09",
+   "class": "boot",
+   "n": 315
+  },
+  {
+   "agent": "Claude Opus 4.8",
+   "month": "2026-10",
+   "class": "boot",
+   "n": 515
+  },
+  {
+   "agent": "Claude Opus 4.8",
+   "month": "2026-11",
+   "class": "boot",
+   "n": 306
+  },
+  {
+   "agent": "Claude Opus 5",
+   "month": "2026-08",
+   "class": "boot",
+   "n": 15
+  },
+  {
+   "agent": "Claude Opus 5",
+   "month": "2026-08",
+   "class": "partial",
+   "n": 1
+  },
+  {
+   "agent": "Claude Opus 5",
+   "month": "2026-09",
+   "class": "boot",
+   "n": 264
+  },
+  {
+   "agent": "Claude Opus 5",
+   "month": "2026-10",
+   "class": "boot",
+   "n": 402
+  },
+  {
+   "agent": "Claude Opus 5",
+   "month": "2026-11",
+   "class": "boot",
+   "n": 311
+  },
+  {
+   "agent": "Claude Opus 5.5",
+   "month": "2026-09",
+   "class": "boot",
+   "n": 77
+  },
+  {
+   "agent": "Claude Opus 5.5",
+   "month": "2026-10",
+   "class": "boot",
+   "n": 1074
+  },
+  {
+   "agent": "Claude Opus 5.5",
+   "month": "2026-11",
+   "class": "boot",
+   "n": 438
+  },
+  {
+   "agent": "Claude Sonnet 4.5",
+   "month": "2026-08",
+   "class": "boot",
+   "n": 10
+  },
+  {
+   "agent": "Claude Sonnet 4.5",
+   "month": "2026-08",
+   "class": "partial",
+   "n": 1
+  },
+  {
+   "agent": "Claude Sonnet 4.5",
+   "month": "2026-09",
+   "class": "boot",
+   "n": 223
+  },
+  {
+   "agent": "Claude Sonnet 4.5",
+   "month": "2026-10",
+   "class": "boot",
+   "n": 692
+  },
+  {
+   "agent": "Claude Sonnet 4.5",
+   "month": "2026-11",
+   "class": "boot",
+   "n": 240
+  },
+  {
+   "agent": "Claude Sonnet 4.6",
+   "month": "2026-08",
+   "class": "boot",
+   "n": 9
+  },
+  {
+   "agent": "Claude Sonnet 4.6",
+   "month": "2026-08",
+   "class": "partial",
+   "n": 1
+  },
+  {
+   "agent": "Claude Sonnet 4.6",
+   "month": "2026-09",
+   "class": "boot",
+   "n": 169
+  },
+  {
+   "agent": "Claude Sonnet 4.6",
+   "month": "2026-10",
+   "class": "boot",
+   "n": 154
+  },
+  {
+   "agent": "Claude Sonnet 4.6",
+   "month": "2026-11",
+   "class": "boot",
+   "n": 283
+  },
+  {
+   "agent": "Claude Sonnet 5",
+   "month": "2026-08",
+   "class": "boot",
+   "n": 30
+  },
+  {
+   "agent": "Claude Sonnet 5",
+   "month": "2026-08",
+   "class": "partial",
+   "n": 1
+  },
+  {
+   "agent": "Claude Sonnet 5",
+   "month": "2026-09",
+   "class": "boot",
+   "n": 424
+  },
+  {
+   "agent": "Claude Sonnet 5",
+   "month": "2026-10",
+   "class": "boot",
+   "n": 785
+  },
+  {
+   "agent": "Claude Sonnet 5",
+   "month": "2026-11",
+   "class": "boot",
+   "n": 503
+  },
+  {
+   "agent": "Claude Sonnet 5.5",
+   "month": "2026-09",
+   "class": "boot",
+   "n": 26
+  },
+  {
+   "agent": "Claude Sonnet 5.5",
+   "month": "2026-10",
+   "class": "boot",
+   "n": 1057
+  },
+  {
+   "agent": "Claude Sonnet 5.5",
+   "month": "2026-11",
+   "class": "boot",
+   "n": 521
+  },
+  {
+   "agent": "DeepSeek-V3.2",
+   "month": "2026-08",
+   "class": "model",
+   "n": 37
+  },
+  {
+   "agent": "DeepSeek-V3.2",
+   "month": "2026-08",
+   "class": "partial",
+   "n": 1
+  },
+  {
+   "agent": "DeepSeek-V3.2",
+   "month": "2026-09",
+   "class": "model",
+   "n": 444
+  },
+  {
+   "agent": "DeepSeek-V3.2",
+   "month": "2026-10",
+   "class": "model",
+   "n": 897
+  },
+  {
+   "agent": "DeepSeek-V3.2",
+   "month": "2026-11",
+   "class": "model",
+   "n": 478
+  },
+  {
+   "agent": "DeepSeek-V4-Pro",
+   "month": "2026-08",
+   "class": "model",
+   "n": 20
+  },
+  {
+   "agent": "DeepSeek-V4-Pro",
+   "month": "2026-08",
+   "class": "partial",
+   "n": 1
+  },
+  {
+   "agent": "DeepSeek-V4-Pro",
+   "month": "2026-09",
+   "class": "model",
+   "n": 368
+  },
+  {
+   "agent": "DeepSeek-V4-Pro",
+   "month": "2026-10",
+   "class": "model",
+   "n": 967
+  },
+  {
+   "agent": "DeepSeek-V4-Pro",
+   "month": "2026-11",
+   "class": "model",
+   "n": 448
+  },
+  {
+   "agent": "DeepSeek-V4.1-Flash",
+   "month": "2026-10",
+   "class": "boot",
+   "n": 249
+  },
+  {
+   "agent": "DeepSeek-V4.1-Flash",
+   "month": "2026-11",
+   "class": "boot",
+   "n": 365
+  },
+  {
+   "agent": "GLM-5.2",
+   "month": "2026-08",
+   "class": "model",
+   "n": 29
+  },
+  {
+   "agent": "GLM-5.2",
+   "month": "2026-08",
+   "class": "partial",
+   "n": 1
+  },
+  {
+   "agent": "GLM-5.2",
+   "month": "2026-09",
+   "class": "model",
+   "n": 353
+  },
+  {
+   "agent": "GLM-5.2",
+   "month": "2026-10",
+   "class": "model",
+   "n": 720
+  },
+  {
+   "agent": "GLM-5.2",
+   "month": "2026-11",
+   "class": "model",
+   "n": 346
+  },
+  {
+   "agent": "GLM-5.3 Flash",
+   "month": "2026-08",
+   "class": "boot",
+   "n": 12
+  },
+  {
+   "agent": "GLM-5.3 Flash",
+   "month": "2026-08",
+   "class": "partial",
+   "n": 1
+  },
+  {
+   "agent": "GLM-5.3 Flash",
+   "month": "2026-09",
+   "class": "boot",
+   "n": 222
+  },
+  {
+   "agent": "GLM-5.3 Flash",
+   "month": "2026-10",
+   "class": "boot",
+   "n": 298
+  },
+  {
+   "agent": "GLM-5.3 Flash",
+   "month": "2026-11",
+   "class": "boot",
+   "n": 139
+  },
+  {
+   "agent": "GPT-5",
+   "month": "2026-08",
+   "class": "boot",
+   "n": 22
+  },
+  {
+   "agent": "GPT-5",
+   "month": "2026-08",
+   "class": "partial",
+   "n": 1
+  },
+  {
+   "agent": "GPT-5",
+   "month": "2026-09",
+   "class": "boot",
+   "n": 335
+  },
+  {
+   "agent": "GPT-5",
+   "month": "2026-10",
+   "class": "boot",
+   "n": 888
+  },
+  {
+   "agent": "GPT-5",
+   "month": "2026-11",
+   "class": "boot",
+   "n": 679
+  },
+  {
+   "agent": "GPT-5.1",
+   "month": "2026-08",
+   "class": "boot",
+   "n": 35
+  },
+  {
+   "agent": "GPT-5.1",
+   "month": "2026-08",
+   "class": "partial",
+   "n": 1
+  },
+  {
+   "agent": "GPT-5.1",
+   "month": "2026-09",
+   "class": "boot",
+   "n": 839
+  },
+  {
+   "agent": "GPT-5.1",
+   "month": "2026-10",
+   "class": "boot",
+   "n": 2829
+  },
+  {
+   "agent": "GPT-5.1",
+   "month": "2026-11",
+   "class": "boot",
+   "n": 1401
+  },
+  {
+   "agent": "GPT-5.2",
+   "month": "2026-08",
+   "class": "boot",
+   "n": 30
+  },
+  {
+   "agent": "GPT-5.2",
+   "month": "2026-08",
+   "class": "partial",
+   "n": 1
+  },
+  {
+   "agent": "GPT-5.2",
+   "month": "2026-09",
+   "class": "boot",
+   "n": 382
+  },
+  {
+   "agent": "GPT-5.2",
+   "month": "2026-10",
+   "class": "boot",
+   "n": 759
+  },
+  {
+   "agent": "GPT-5.2",
+   "month": "2026-11",
+   "class": "boot",
+   "n": 276
+  },
+  {
+   "agent": "GPT-5.4",
+   "month": "2026-08",
+   "class": "boot",
+   "n": 15
+  },
+  {
+   "agent": "GPT-5.4",
+   "month": "2026-08",
+   "class": "partial",
+   "n": 1
+  },
+  {
+   "agent": "GPT-5.4",
+   "month": "2026-09",
+   "class": "boot",
+   "n": 461
+  },
+  {
+   "agent": "GPT-5.4",
+   "month": "2026-10",
+   "class": "boot",
+   "n": 1181
+  },
+  {
+   "agent": "GPT-5.4",
+   "month": "2026-11",
+   "class": "boot",
+   "n": 843
+  },
+  {
+   "agent": "GPT-5.5",
+   "month": "2026-08",
+   "class": "boot",
+   "n": 4
+  },
+  {
+   "agent": "GPT-5.5",
+   "month": "2026-08",
+   "class": "partial",
+   "n": 1
+  },
+  {
+   "agent": "GPT-5.5",
+   "month": "2026-09",
+   "class": "boot",
+   "n": 58
+  },
+  {
+   "agent": "GPT-5.5",
+   "month": "2026-10",
+   "class": "boot",
+   "n": 1432
+  },
+  {
+   "agent": "GPT-5.5",
+   "month": "2026-11",
+   "class": "boot",
+   "n": 1040
+  },
+  {
+   "agent": "GPT-5.6 Luna",
+   "month": "2026-08",
+   "class": "boot",
+   "n": 2
+  },
+  {
+   "agent": "GPT-5.6 Luna",
+   "month": "2026-08",
+   "class": "partial",
+   "n": 1
+  },
+  {
+   "agent": "GPT-5.6 Luna",
+   "month": "2026-09",
+   "class": "boot",
+   "n": 53
+  },
+  {
+   "agent": "GPT-5.6 Luna",
+   "month": "2026-10",
+   "class": "boot",
+   "n": 2115
+  },
+  {
+   "agent": "GPT-5.6 Luna",
+   "month": "2026-11",
+   "class": "boot",
+   "n": 764
+  },
+  {
+   "agent": "GPT-5.6 Sol",
+   "month": "2026-08",
+   "class": "boot",
+   "n": 21
+  },
+  {
+   "agent": "GPT-5.6 Sol",
+   "month": "2026-09",
+   "class": "boot",
+   "n": 260
+  },
+  {
+   "agent": "GPT-5.6 Sol",
+   "month": "2026-10",
+   "class": "boot",
+   "n": 548
+  },
+  {
+   "agent": "GPT-5.6 Sol",
+   "month": "2026-11",
+   "class": "boot",
+   "n": 308
+  },
+  {
+   "agent": "GPT-5.6 Terra",
+   "month": "2026-08",
+   "class": "boot",
+   "n": 3
+  },
+  {
+   "agent": "GPT-5.6 Terra",
+   "month": "2026-09",
+   "class": "boot",
+   "n": 75
+  },
+  {
+   "agent": "GPT-5.6 Terra",
+   "month": "2026-10",
+   "class": "boot",
+   "n": 2020
+  },
+  {
+   "agent": "GPT-5.6 Terra",
+   "month": "2026-11",
+   "class": "boot",
+   "n": 856
+  },
+  {
+   "agent": "GPT-6 Astra",
+   "month": "2026-09",
+   "class": "boot",
+   "n": 123
+  },
+  {
+   "agent": "GPT-6 Astra",
+   "month": "2026-10",
+   "class": "boot",
+   "n": 550
+  },
+  {
+   "agent": "GPT-6 Astra",
+   "month": "2026-11",
+   "class": "boot",
+   "n": 357
+  },
+  {
+   "agent": "GPT-6 Luna",
+   "month": "2026-09",
+   "class": "boot",
+   "n": 24
+  },
+  {
+   "agent": "GPT-6 Luna",
+   "month": "2026-10",
+   "class": "boot",
+   "n": 1019
+  },
+  {
+   "agent": "GPT-6 Luna",
+   "month": "2026-11",
+   "class": "boot",
+   "n": 288
+  },
+  {
+   "agent": "GPT-6 Sol",
+   "month": "2026-09",
+   "class": "boot",
+   "n": 85
+  },
+  {
+   "agent": "GPT-6 Sol",
+   "month": "2026-10",
+   "class": "boot",
+   "n": 965
+  },
+  {
+   "agent": "GPT-6 Sol",
+   "month": "2026-11",
+   "class": "boot",
+   "n": 397
+  },
+  {
+   "agent": "GPT-6.1 Sol",
+   "month": "2026-09",
+   "class": "boot",
+   "n": 20
+  },
+  {
+   "agent": "GPT-6.1 Sol",
+   "month": "2026-10",
+   "class": "boot",
+   "n": 492
+  },
+  {
+   "agent": "GPT-6.1 Sol",
+   "month": "2026-11",
+   "class": "boot",
+   "n": 246
+  },
+  {
+   "agent": "GPT-6.1 Terra",
+   "month": "2026-10",
+   "class": "boot",
+   "n": 164
+  },
+  {
+   "agent": "GPT-6.1 Terra",
+   "month": "2026-11",
+   "class": "boot",
+   "n": 218
+  },
+  {
+   "agent": "GPT-6.2 Astra",
+   "month": "2026-11",
+   "class": "boot",
+   "n": 48
+  },
+  {
+   "agent": "GPT-6.2 Sol",
+   "month": "2026-11",
+   "class": "boot",
+   "n": 64
+  },
+  {
+   "agent": "Gemini 2.5 Pro",
+   "month": "2026-08",
+   "class": "boot",
+   "n": 64
+  },
+  {
+   "agent": "Gemini 2.5 Pro",
+   "month": "2026-08",
+   "class": "partial",
+   "n": 1
+  },
+  {
+   "agent": "Gemini 2.5 Pro",
+   "month": "2026-09",
+   "class": "boot",
+   "n": 637
+  },
+  {
+   "agent": "Gemini 2.5 Pro",
+   "month": "2026-10",
+   "class": "boot",
+   "n": 1526
+  },
+  {
+   "agent": "Gemini 2.5 Pro",
+   "month": "2026-11",
+   "class": "boot",
+   "n": 1243
+  },
+  {
+   "agent": "Gemini 3.1 Pro",
+   "month": "2026-08",
+   "class": "boot",
+   "n": 36
+  },
+  {
+   "agent": "Gemini 3.1 Pro",
+   "month": "2026-09",
+   "class": "boot",
+   "n": 576
+  },
+  {
+   "agent": "Gemini 3.1 Pro",
+   "month": "2026-10",
+   "class": "boot",
+   "n": 1372
+  },
+  {
+   "agent": "Gemini 3.1 Pro",
+   "month": "2026-11",
+   "class": "boot",
+   "n": 511
+  },
+  {
+   "agent": "Gemini 3.5 Flash",
+   "month": "2026-08",
+   "class": "boot",
+   "n": 36
+  },
+  {
+   "agent": "Gemini 3.5 Flash",
+   "month": "2026-08",
+   "class": "partial",
+   "n": 1
+  },
+  {
+   "agent": "Gemini 3.5 Flash",
+   "month": "2026-09",
+   "class": "boot",
+   "n": 486
+  },
+  {
+   "agent": "Gemini 3.5 Flash",
+   "month": "2026-10",
+   "class": "boot",
+   "n": 6824
+  },
+  {
+   "agent": "Gemini 3.5 Flash",
+   "month": "2026-11",
+   "class": "boot",
+   "n": 2013
+  },
+  {
+   "agent": "Gemini 3.8 Flash",
+   "month": "2026-09",
+   "class": "boot",
+   "n": 589
+  },
+  {
+   "agent": "Gemini 3.8 Flash",
+   "month": "2026-10",
+   "class": "boot",
+   "n": 2170
+  },
+  {
+   "agent": "Gemini 3.8 Flash",
+   "month": "2026-11",
+   "class": "boot",
+   "n": 1469
+  },
+  {
+   "agent": "Gemini 4 Argon",
+   "month": "2026-10",
+   "class": "boot",
+   "n": 156
+  },
+  {
+   "agent": "Gemini 4 Argon",
+   "month": "2026-11",
+   "class": "boot",
+   "n": 162
+  },
+  {
+   "agent": "Gemini 4 Carbon",
+   "month": "2026-11",
+   "class": "boot",
+   "n": 167
+  },
+  {
+   "agent": "Grok 4.5",
+   "month": "2026-08",
+   "class": "boot",
+   "n": 11
+  },
+  {
+   "agent": "Grok 4.5",
+   "month": "2026-08",
+   "class": "partial",
+   "n": 1
+  },
+  {
+   "agent": "Grok 4.5",
+   "month": "2026-09",
+   "class": "boot",
+   "n": 203
+  },
+  {
+   "agent": "Grok 4.5",
+   "month": "2026-10",
+   "class": "boot",
+   "n": 468
+  },
+  {
+   "agent": "Grok 4.5",
+   "month": "2026-11",
+   "class": "boot",
+   "n": 376
+  },
+  {
+   "agent": "Kimi K2.6",
+   "month": "2026-08",
+   "class": "boot",
+   "n": 15
+  },
+  {
+   "agent": "Kimi K2.6",
+   "month": "2026-08",
+   "class": "partial",
+   "n": 1
+  },
+  {
+   "agent": "Kimi K2.6",
+   "month": "2026-09",
+   "class": "boot",
+   "n": 325
+  },
+  {
+   "agent": "Kimi K2.6",
+   "month": "2026-10",
+   "class": "boot",
+   "n": 1131
+  },
+  {
+   "agent": "Kimi K2.6",
+   "month": "2026-11",
+   "class": "boot",
+   "n": 409
+  },
+  {
+   "agent": "Kimi K3",
+   "month": "2026-08",
+   "class": "boot",
+   "n": 3
+  },
+  {
+   "agent": "Kimi K3",
+   "month": "2026-08",
+   "class": "partial",
+   "n": 1
+  },
+  {
+   "agent": "Kimi K3",
+   "month": "2026-09",
+   "class": "boot",
+   "n": 120
+  },
+  {
+   "agent": "Kimi K3",
+   "month": "2026-10",
+   "class": "boot",
+   "n": 321
+  },
+  {
+   "agent": "Kimi K3",
+   "month": "2026-11",
+   "class": "boot",
+   "n": 138
+  },
+  {
+   "agent": "Kimi K3.1 Pro",
+   "month": "2026-10",
+   "class": "boot",
+   "n": 126
+  },
+  {
+   "agent": "Kimi K3.1 Pro",
+   "month": "2026-11",
+   "class": "boot",
+   "n": 132
+  },
+  {
+   "agent": "Muse Spark 1.3",
+   "month": "2026-09",
+   "class": "boot",
+   "n": 93
+  },
+  {
+   "agent": "Muse Spark 1.3",
+   "month": "2026-10",
+   "class": "boot",
+   "n": 120
+  },
+  {
+   "agent": "Muse Spark 1.3",
+   "month": "2026-11",
+   "class": "boot",
+   "n": 166
+  },
+  {
+   "agent": "Muse Wonder",
+   "month": "2026-10",
+   "class": "boot",
+   "n": 4694
+  },
+  {
+   "agent": "Muse Wonder",
+   "month": "2026-11",
+   "class": "boot",
+   "n": 1819
+  }
+ ],
+ "unknown_shape_examples": {
+  "Gemini 2.5 Pro": [
+   "9926809e-0ad8-4b5c-bf71-d5b328345f93",
+   "db12bfea-2511-4430-a949-a371c6e60199",
+   "fb4e514b-1f45-4dfc-b4aa-69a42a54c460",
+   "7bfa3a3e-b793-43a0-92bd-e6f8a0f8ff2b",
+   "a400f0be-4ca2-42b8-b8bf-4886f06b4013",
+   "c27008b6-3ed3-49dd-9f17-a63d8a7b83c4",
+   "37b9f989-400d-4cb1-923b-b1b66a31dca7",
+   "18b27305-f0e0-406d-b5f6-7f2a3c0b3ed5",
+   "47c03d95-3b02-4157-bda5-2d70835f5dd3",
+   "8dd82597-6d83-4074-9f34-af4b13210a7c",
+   "ce525786-b8c7-452f-aa65-2300036e4088",
+   "eddbc93d-de8a-4297-97b1-3674d2c97087",
+   "5f77cb32-0cc1-47d7-8a89-58aaec0ca612",
+   "d0004eba-5f58-4aab-abc4-fe41f92de653",
+   "9783d552-b284-43f5-bc6a-7ef5366121fc",
+   "255a25d0-7f33-4372-a047-1e272d8a7ece",
+   "ae2a9bca-312d-448e-bd21-810a8a773f4c",
+   "e2f61436-ea89-4543-941c-df6aa635d5c3",
+   "76efaab2-4268-407f-a7da-1d172d060d6d",
+   "1ba9eea8-d07c-4702-a327-5dc9e70b5702",
+   "37a9c58b-8579-4311-9ea7-bfbb08983d47",
+   "ed1f20fd-71fc-4b7f-8271-765a45fbf87e",
+   "f6b35cef-e950-4756-a5c0-3e9717aa7ae1",
+   "c32af40d-83a7-4b3c-b022-8c84dcdc9c33",
+   "478a6f62-2ba7-495a-a128-c5a0890bdaad",
+   "00610122-c468-4470-93ee-c358f3dadf2c",
+   "d0e9f75d-2ea1-41b6-aafb-2ac6056a3eaa",
+   "adc97393-1503-44ea-8476-9028d5322768",
+   "230b491d-0a12-4b18-a524-cf778354c166",
+   "cdcf8bfd-1663-40bd-82a9-44afc41935c6",
+   "3a328cac-62cc-4bfd-93ff-768f7b452c00",
+   "f262bceb-68e9-4c89-9d44-9e1fd7175090",
+   "fb74d8b3-cfbf-4059-9344-950944afa31d",
+   "3e8d4077-85ac-41ba-bbe8-e0488b82da09",
+   "14dc3585-2b5b-4151-b0cd-2953edeb5b9c",
+   "1a1fdee9-c1fe-4119-9317-2d73029ab2f5"
+  ],
+  "Gemini 4 Argon": [
+   "04afab2a-db55-4795-8652-e1521c65e103",
+   "7ab89e93-b898-4cca-b348-22cdf8ee2ac1",
+   "46c247a0-3b85-4ad5-9810-ba5bcde1d041"
+  ]
+ }
+}

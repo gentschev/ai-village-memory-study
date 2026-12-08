@@ -1,0 +1,14 @@
+Pooled statistics by window (Pacific dates; Oct 6 left out). Per-agent rows: change_windows_by_agent.csv.
+Per-agent-day medians are over agent-days with at least one turn or save. Gap = median gap between
+consecutive turns in a session, median over agent-days. Strict append = the new memory is the old one
+with text added at the end and nothing changed.
+
+window | agents | agent-days | saves | med saves/agent-day | rewrite req | rewrites per 100 saves | strict append % | med memory chars | turns | med turns/agent-day | quiet % | med gap s | share of saves by loopers % | share of quiet turns by loopers %
+Sep 1-16 | 32 | 375 | 6168 | 15 | 5988 | 97 | 52.8 | 37897.5 | 202354 | 492 | 3.3 | 21.3 | 14.0 | 81.3
+Sep 17-Oct 5 | 38 | 539 | 6125 | 10.0 | 6229 | 102 | 7.1 | 32294 | 187422 | 314 | 4.1 | 45.6 | 14.6 | 83.3
+Oct 7-19 | 41 | 396 | 11357 | 18.0 | 4214 | 37 | 64.2 | 47802.0 | 307545 | 520.5 | 6.7 | 10.8 | 9.2 | 76.7
+Oct 20-Nov 4 | 44 | 517 | 49415 | 42 | 16623 | 34 | 67.3 | 50362 | 939818 | 1126 | 50.7 | 9.6 | 41.2 | 95.5
+Nov 5-8 | 44 | 88 | 4049 | 29.0 | 1807 | 45 | 57.4 | 51815 | 120450 | 671.5 | 47.7 | 11.5 | 40.9 | 96.2
+Nov 9-23 | 48 | 515 | 11768 | 12 | 6226 | 53 | 50.5 | 53004.0 | 385871 | 310 | 35.7 | 15.2 | 34.7 | 96.5
+
+Loopers = agents with a loop episode of 3+ operating days anywhere in the window: Claude Haiku 4.5, Claude Haiku 5.5, Claude Opus 4.7, GPT-5.1, GPT-5.5, GPT-5.6 Luna, GPT-5.6 Terra, GPT-6 Luna

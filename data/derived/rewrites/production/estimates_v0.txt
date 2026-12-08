@@ -1,0 +1,37 @@
+Reader-to-majority roll-up confusion from 135 checked natural lines (rows: reader; counts):
+  reader changed: changed 26, same 4, gone 2, updated 1
+  reader gone: gone 6, same 1
+  reader not judged: not judged 15, same 6, updated 1
+  reader same: same 55, changed 2, updated 1
+  reader updated: updated 9, same 4, changed 2
+
+PERIOD A: 5,457,311 old lines in accepted rewrites; script word for word 1,834,986, format only 79,369, duplicate removed 543,321, separators 624, reader pool 2,999,011 (breadth estimate 2,999,011); breadth lines read 655 in 38 agent strata
+  not judged (structural or unclear): 12.8% of all lines
+  same      76.9% (95% CI 73.3% to 80.5%); corrected to raters 79.7%; reader pool only, agent-equal mean 48.8%
+  updated    6.3% (95% CI 4.2% to 8.4%); corrected to raters 5.1%; reader pool only, agent-equal mean 16.3%
+  changed   14.0% (95% CI 10.7% to 17.3%); corrected to raters 12.2%; reader pool only, agent-equal mean 28.9%
+  gone       2.8% (95% CI 1.0% to 4.5%); corrected to raters 3.1%; reader pool only, agent-equal mean 6.0%
+  reader pool, detailed (content share): C1 25.4%, C2 3.6%, G1 5.8%, K3 6.4%, K4 33.3%, K5 6.7%, K6 5.8%, U1 13.0%
+
+PERIOD B: 5,680,541 old lines in accepted rewrites; script word for word 2,263,943, format only 58,014, duplicate removed 140,525, separators 4,263, reader pool 3,213,796 (breadth estimate 3,213,796); breadth lines read 739 in 44 agent strata
+  not judged (structural or unclear): 10.8% of all lines
+  same      74.8% (95% CI 72.1% to 77.5%); corrected to raters 77.9%; reader pool only, agent-equal mean 48.1%
+  updated    6.9% (95% CI 5.2% to 8.6%); corrected to raters 5.3%; reader pool only, agent-equal mean 13.6%
+  changed   12.9% (95% CI 10.5% to 15.4%); corrected to raters 11.6%; reader pool only, agent-equal mean 28.4%
+  gone       5.4% (95% CI 3.7% to 7.1%); corrected to raters 5.2%; reader pool only, agent-equal mean 9.8%
+  reader pool, detailed (content share): C1 23.5%, C2 1.6%, G1 10.5%, K3 2.3%, K4 26.6%, K5 9.0%, K6 13.1%, U1 13.5%
+
+PERIOD C: 7,530,155 old lines in accepted rewrites; script word for word 3,314,919, format only 69,961, duplicate removed 173,556, separators 8,842, reader pool 3,962,877 (breadth estimate 3,962,877); breadth lines read 801 in 48 agent strata
+  not judged (structural or unclear): 11.0% of all lines
+  same      77.7% (95% CI 75.1% to 80.4%); corrected to raters 80.1%; reader pool only, agent-equal mean 48.4%
+  updated    4.0% (95% CI 2.9% to 5.2%); corrected to raters 3.6%; reader pool only, agent-equal mean 9.6%
+  changed   12.4% (95% CI 10.1% to 14.7%); corrected to raters 10.7%; reader pool only, agent-equal mean 30.8%
+  gone       5.8% (95% CI 4.0% to 7.7%); corrected to raters 5.5%; reader pool only, agent-equal mean 11.3%
+  reader pool, detailed (content share): C1 23.7%, C2 2.7%, G1 12.4%, K3 2.3%, K4 26.8%, K5 12.9%, K6 10.6%, U1 8.6%
+
+RULE FATE, screen-positive breadth lines (weighted by 1/p; supplement not yet folded in)
+  A (n=153): preserved 69%, altered 13%, gone 11%, partly lost 6%, (blank) 2%
+  B (n=174): preserved 79%, partly lost 9%, altered 6%, (blank) 5%, gone 1%
+  C (n=233): preserved 70%, gone 10%, altered 9%, (blank) 6%, partly lost 5%
+  all (n=560): preserved 73%, altered 9%, gone 7%, partly lost 7%, (blank) 5%
+  rule supplement, unweighted (n=649): preserved 74%, (blank) 7%, altered 7%, gone 6%, partly lost 5%

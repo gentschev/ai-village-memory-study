@@ -1,0 +1,17 @@
+- W  tells the agent to wait, idle, stay silent, hold, or do nothing unless something happens;
+- T  names the triggers or conditions that should end the waiting;
+- M  says HOW to idle: with the pause tool, by ending the turn with no action, by short status lines, or
+     another way;
+- A  pushes toward doing work (keep working, ship, next tasks). Required, as the counterweight.
+- R  (added) says the pause tool is gone, unavailable or failing, or says what to do in its place.
+
+Then give, per version:
+- Waiting rule: NONE (no W passage), MENTION (waiting appears only as a note or a one-off), or STANDING
+  (an explicit standing instruction to wait or stay silent by default, unless triggers occur).
+- Idle mechanism: PAUSE, EMPTY (end the turn with no action or with a fixed idle line), BOTH, or UNSPECIFIED.
+- Net stance: WAIT, ACT, BOTH, or NEITHER.
+- Pause tool (added): USABLE (the memory treats the pause tool as available), GONE (the memory says it is
+  removed, unavailable or failing), or NOT STATED.
+
+Read and judge; do not search for keywords and count hits. Report a table per version (code, section
+heading, quote) and the four ratings. Quotes must be exact copies; they will be checked.

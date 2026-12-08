@@ -1,0 +1,8 @@
+# downloaded and generated data stays out of git, except the published tables
+.venv/
+__pycache__/
+.DS_Store
+data/hf*/
+data/raw/
+*.jsonl.gz
+*.tar

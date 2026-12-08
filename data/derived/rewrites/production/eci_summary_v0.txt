@@ -1,0 +1,9 @@
+agents with an ECI score 47
+
+1. Rewrites with a size target (from 10-07), 45 agents with a score and 50+ such rewrites
+   ECI against median output / target: +0.71; against share of rewrites over the stated maximum: +0.72
+
+2. ECI against the agent's median share of distinct old lines kept word for word, by period
+   agents with 20+ rewrites in the period: A Sep 1-Oct 6: +0.04 (38 agents); B Oct 7-27: +0.46 (42 agents); C Oct 28-Nov 23: +0.39 (46 agents)
+   agents with 10+ rewrites in the period: A Sep 1-Oct 6: +0.04 (38 agents); B Oct 7-27: +0.51 (44 agents); C Oct 28-Nov 23: +0.41 (47 agents)
+   agents with 40+ rewrites in the period: A Sep 1-Oct 6: +0.04 (37 agents); B Oct 7-27: +0.46 (41 agents); C Oct 28-Nov 23: +0.47 (44 agents)

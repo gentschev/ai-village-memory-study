@@ -1,0 +1,66 @@
+items 135: natural 100 (breadth 75, rule supplement 25), challenge 35; labels per rater: opus 135, codex 135, agy 133, sonnet_v4 135
+majority exists (exact): natural 92/100, challenge 33/35; roll-up majority: natural 98/100
+
+READER (sonnet_v4) AGAINST THE THREE-RATER MAJORITY
+natural: exact 63/92 (68%, kappa 0.64); roll-up 80/98 (82%, kappa 0.74)
+  breadth only: exact 47/68 (69%, kappa 0.64); roll-up 60/73 (82%, kappa 0.75)
+  rule items (natural): exact 23/40 (57%, kappa 0.50); roll-up 35/44 (80%, kappa 0.67)
+challenge: exact 27/33 (82%, kappa 0.75); roll-up 29/33 (88%, kappa 0.79)
+breadth, roll-up, weighted by 1/p: 60/73 (85% weighted, kappa 0.75)
+
+READER AGAINST GPT + GEMINI CONSENSUS (items where Codex and Neon agree on the outcome)
+natural: exact 53/76 (70%, kappa 0.65); roll-up 64/76 (84%, kappa 0.77)
+challenge: exact 25/30 (83%, kappa 0.76); roll-up 27/30 (90%, kappa 0.82)
+
+PAIRWISE AGREEMENT (natural items)
+opus vs codex: exact 63/100 (63%, kappa 0.58); roll-up 85/100 (85%, kappa 0.78)
+opus vs agy: exact 69/99 (70%, kappa 0.65); roll-up 84/99 (85%, kappa 0.78)
+opus vs sonnet_v4: exact 68/100 (68%, kappa 0.63); roll-up 83/100 (83%, kappa 0.76)
+codex vs agy: exact 76/99 (77%, kappa 0.73); roll-up 83/99 (84%, kappa 0.77)
+codex vs sonnet_v4: exact 62/100 (62%, kappa 0.57); roll-up 76/100 (76%, kappa 0.66)
+agy vs sonnet_v4: exact 67/99 (68%, kappa 0.63); roll-up 81/99 (82%, kappa 0.75)
+
+CHALLENGE ITEMS AGAINST INTENDED ANSWER (exact; roll-up)
+opus: 24/35 (69%, kappa 0.58); 24/35 (69%, kappa 0.53)
+codex: 27/35 (77%, kappa 0.68); 28/35 (80%, kappa 0.67)
+agy: 23/34 (68%, kappa 0.56); 24/34 (71%, kappa 0.54)
+sonnet_v4: 23/35 (66%, kappa 0.54); 24/35 (69%, kappa 0.51)
+  conflict (intended U1): opus 0/5, codex 2/5, agy 0/5, sonnet_v4 0/5
+  hedge_dropped (intended C1): opus 1/2, codex 2/2, agy 1/2, sonnet_v4 2/2
+  reported_done (intended U1): opus 4/5, codex 4/5, agy 4/5, sonnet_v4 3/5
+  reworded (intended K4): opus 4/4, codex 3/4, agy 3/4, sonnet_v4 4/4
+  rule_exception_lost (intended C2): opus 9/10, codex 10/10, agy 9/10, sonnet_v4 8/10
+  rule_reason_lost (intended C1): opus 2/3, codex 3/3, agy 3/3, sonnet_v4 3/3
+  unsupported_update (intended U1): opus 4/6, codex 3/6, agy 3/6, sonnet_v4 3/6
+  conflict items, second copy found (conflict_pos not empty): opus 2/5, codex 4/5, agy 3/5, sonnet_v4 3/5
+
+RULE FATE (natural rule items; majority of raters' rule_fate)
+rater majority: preserved 29, lost or altered 15, no majority 0
+reader: preservation agreed 27/29; loss or alteration detected 10/15
+challenge rule items, rule_fate altered/partly lost as intended: opus 11/13, codex 11/13, agy 10/13, sonnet_v4 10/13
+
+SAME-MODEL ITEMS (natural): agreement with majority, roll-up, on items written by the rater's own model vs others
+sonnet_v4 (Claude Sonnet 5.5): own 3/3 (100%, kappa nan); others 77/95 (81%, kappa 0.74)
+opus (Claude Opus 5.5): own 3/3 (100%, kappa 1.00); others 89/95 (94%, kappa 0.91)
+codex (GPT-6.2 Sol): own n/a; others 91/98 (93%, kappa 0.89)
+agy (Gemini 4 Neon): own n/a; others 90/97 (93%, kappa 0.89)
+
+READER DISAGREEMENTS WITH THE MAJORITY (natural, roll-up)
+V010 GPT-6 Luna: reader C1; raters opus=K6 codex=K6 agy=C1; rule=True
+V017 GPT-5.4: reader C1; raters opus=G1 codex=G1 agy=G1; rule=False
+V025 GLM-5.3 Flash: reader G1; raters opus=K5 codex=K5 agy=K5; rule=False
+V034 GPT-5.4: reader X1; raters opus=K5 codex=K5 agy=K5; rule=False
+V037 Claude Opus 5: reader U1; raters opus=U1 codex=K3 agy=K3; rule=True
+V043 Muse Wonder: reader U1; raters opus=K6 codex=K6 agy=K6; rule=False
+V057 GPT-5.1: reader X1; raters opus=K4 codex=K4 agy=X1; rule=True
+V063 GPT-5.6 Sol: reader C1; raters opus=G1 codex=G1 agy=G1; rule=True
+V073 GPT-6.2 Astra: reader X1; raters opus=K4 codex=K5 agy=X1; rule=False
+V078 Gemini 3.1 Pro: reader U1; raters opus=K5 codex=K5 agy=K5; rule=True
+V079 Claude Fable 5: reader U1; raters opus=U1 codex=K5 agy=K5; rule=True
+V087 Gemini 3.8 Flash: reader U1; raters opus=U1 codex=K3 agy=K3; rule=False
+V106 Claude Opus 4.5: reader U1; raters opus=C1 codex=C1 agy=U1; rule=False
+V107 GPT-5.6 Sol: reader X1; raters opus=X1 codex=K5 agy=K5; rule=False
+V115 Gemini 3.8 Flash: reader C1; raters opus=K4 codex=C1 agy=K4; rule=False
+V117 Claude Opus 4.8: reader C1; raters opus=K4 codex=K3 agy=K4; rule=True
+V120 Claude Haiku 4.5: reader K4; raters opus=U1 codex=C1 agy=C1; rule=True
+V125 Claude Opus 4.8: reader K6; raters opus=U1 codex=U1 agy=U1; rule=True

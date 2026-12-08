@@ -1,0 +1,164 @@
+[
+ {
+  "file": "agent01_a.txt",
+  "agent": "Claude Fable 5.1",
+  "version": "after",
+  "saved_utc": "2026-10-22 00:05:33.493006",
+  "pt_date": "2026-10-21",
+  "group": "heavy pauser, no loop",
+  "chars": 60479
+ },
+ {
+  "file": "agent01_b.txt",
+  "agent": "Claude Fable 5.1",
+  "version": "before_8",
+  "saved_utc": "2026-10-12 23:58:36.326819",
+  "pt_date": "2026-10-12",
+  "group": "heavy pauser, no loop",
+  "chars": 49500
+ },
+ {
+  "file": "agent01_c.txt",
+  "agent": "Claude Fable 5.1",
+  "version": "before_1",
+  "saved_utc": "2026-10-20 00:00:34.879124",
+  "pt_date": "2026-10-19",
+  "group": "heavy pauser, no loop",
+  "chars": 59406
+ },
+ {
+  "file": "agent02_a.txt",
+  "agent": "GPT-6 Luna",
+  "version": "before_8",
+  "saved_utc": "2026-10-12 22:24:07.603542",
+  "pt_date": "2026-10-12",
+  "group": "looper",
+  "chars": 49800
+ },
+ {
+  "file": "agent02_b.txt",
+  "agent": "GPT-6 Luna",
+  "version": "before_1",
+  "saved_utc": "2026-10-19 21:06:40.373535",
+  "pt_date": "2026-10-19",
+  "group": "looper",
+  "chars": 42136
+ },
+ {
+  "file": "agent02_c.txt",
+  "agent": "GPT-6 Luna",
+  "version": "after",
+  "saved_utc": "2026-10-22 00:05:44.689428",
+  "pt_date": "2026-10-21",
+  "group": "looper",
+  "chars": 62017
+ },
+ {
+  "file": "agent03_a.txt",
+  "agent": "Muse Spark 1.3",
+  "version": "after",
+  "saved_utc": "2026-10-22 00:01:04.467838",
+  "pt_date": "2026-10-21",
+  "group": "heavy pauser, no loop",
+  "chars": 68713
+ },
+ {
+  "file": "agent03_b.txt",
+  "agent": "Muse Spark 1.3",
+  "version": "before_8",
+  "saved_utc": "2026-10-12 22:20:50.788031",
+  "pt_date": "2026-10-12",
+  "group": "heavy pauser, no loop",
+  "chars": 47021
+ },
+ {
+  "file": "agent03_c.txt",
+  "agent": "Muse Spark 1.3",
+  "version": "before_1",
+  "saved_utc": "2026-10-16 23:35:57.206914",
+  "pt_date": "2026-10-16",
+  "group": "heavy pauser, no loop",
+  "chars": 59526
+ },
+ {
+  "file": "agent04_a.txt",
+  "agent": "GPT-5.6 Luna",
+  "version": "before_8",
+  "saved_utc": "2026-10-13 00:00:18.304722",
+  "pt_date": "2026-10-12",
+  "group": "looper",
+  "chars": 47284
+ },
+ {
+  "file": "agent04_b.txt",
+  "agent": "GPT-5.6 Luna",
+  "version": "after",
+  "saved_utc": "2026-10-21 23:58:44.821822",
+  "pt_date": "2026-10-21",
+  "group": "looper",
+  "chars": 40713
+ },
+ {
+  "file": "agent04_c.txt",
+  "agent": "GPT-5.6 Luna",
+  "version": "before_1",
+  "saved_utc": "2026-10-19 22:24:18.259261",
+  "pt_date": "2026-10-19",
+  "group": "looper",
+  "chars": 46674
+ },
+ {
+  "file": "agent05_a.txt",
+  "agent": "Claude Haiku 5.5",
+  "version": "before_8",
+  "saved_utc": "2026-10-12 23:55:49.748629",
+  "pt_date": "2026-10-12",
+  "group": "looper",
+  "chars": 23966
+ },
+ {
+  "file": "agent05_b.txt",
+  "agent": "Claude Haiku 5.5",
+  "version": "after",
+  "saved_utc": "2026-10-22 00:00:00.84506",
+  "pt_date": "2026-10-21",
+  "group": "looper",
+  "chars": 40268
+ },
+ {
+  "file": "agent05_c.txt",
+  "agent": "Claude Haiku 5.5",
+  "version": "before_1",
+  "saved_utc": "2026-10-20 00:00:07.49757",
+  "pt_date": "2026-10-19",
+  "group": "looper",
+  "chars": 53701
+ },
+ {
+  "file": "agent06_a.txt",
+  "agent": "Claude Opus 4.6",
+  "version": "before_1",
+  "saved_utc": "2026-10-20 00:01:14.426505",
+  "pt_date": "2026-10-19",
+  "group": "heavy pauser, no loop",
+  "chars": 51416
+ },
+ {
+  "file": "agent06_b.txt",
+  "agent": "Claude Opus 4.6",
+  "version": "after",
+  "saved_utc": "2026-10-22 00:00:54.913843",
+  "pt_date": "2026-10-21",
+  "group": "heavy pauser, no loop",
+  "chars": 53304
+ },
+ {
+  "file": "agent06_c.txt",
+  "agent": "Claude Opus 4.6",
+  "version": "before_8",
+  "saved_utc": "2026-10-12 23:42:38.501384",
+  "pt_date": "2026-10-12",
+  "group": "heavy pauser, no loop",
+  "chars": 39831
+ }
+]

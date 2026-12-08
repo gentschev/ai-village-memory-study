@@ -1,0 +1,18 @@
+rewrite requests 41,282; with a reply 41,124
+
+1. Output against the target, requests with a character target (from 10-07): 28,782 replies, 47 agents
+   every reply counted once: median output / target 1.43; over the stated maximum 69%
+   every agent counted once, 5+ replies (47 agents): median of the agents' median output / target 1.34; agents with most replies over the maximum 27 of 47; share over the maximum, mean 58%, median 79%
+   agents active before 10-05 that never had a loop episode (29 agents): median of the agents' median output / target 1.29; agents with most replies over the maximum 17 of 29; share over the maximum, mean 56%, median 79%
+   the same agents, Oct 8 to 14 only (29 agents): median of the agents' median output / target 1.11; agents with most replies over the maximum 15 of 29; share over the maximum, mean 50%, median 56%
+
+2. Median old memory and rewrite output, characters, the same agents (median of agent medians)
+   Sep 24 to 30: 29 agents; old memory 55,353, output 31,749
+   Oct 1 to 5: 29 agents; old memory 61,872, output 35,683
+   Oct 8 to 14: 29 agents; old memory 66,244, output 42,336
+   The trigger rose from 15,000 to 60,000 characters on 10-06, so longer inputs and outputs after it are expected; the finding is the output against the stated target and maximum in part 1.
+
+3. Which replies were saved as written
+   over the stated maximum (character limits): 19,850 replies; saved as written 19,573; other status {'reply-changed': 277}
+   under the 7,500-character floor: 802 replies; saved as written 0; status {'reply-changed': 800, 'none': 2}
+   requests with a word floor instead (Claude 3 Opus): 37; replies under 7,500 characters among them 25, all above their own floor of 200 words

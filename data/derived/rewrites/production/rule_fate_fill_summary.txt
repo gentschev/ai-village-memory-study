@@ -1,0 +1,19 @@
+Rule verdicts completed (scripts/complete_rule_fate.py): 67 of 1209 screen-flagged lines had an empty rule_fate in production/reader_v4.jsonl.
+  second request to the reader: 30
+  not a rule line (line outcome X1): 20
+  line outcome carries the whole line: 15
+  line outcome gone: 2
+  by source, line outcome, verdict given, finished to-do:
+    line outcome carries the whole line | K4 | preserved | -: 7
+    line outcome carries the whole line | K3 | preserved | -: 5
+    line outcome carries the whole line | K6 | preserved | -: 2
+    line outcome carries the whole line | K5 | preserved | -: 1
+    line outcome gone | G1 | gone | -: 2
+    not a rule line (line outcome X1) | X1 | (none) | -: 20
+    second request to the reader | U1 | preserved | to-do reported done: 18
+    second request to the reader | U1 | preserved | -: 6
+    second request to the reader | C1 | altered | -: 2
+    second request to the reader | C1 | preserved | -: 2
+    second request to the reader | U1 | gone | to-do reported done: 1
+    second request to the reader | U1 | altered | -: 1
+Finished to-dos among screen-flagged lines (line outcome U1, reported done): 71; verdicts: preserved 63, gone 4, altered 3, partly lost 1

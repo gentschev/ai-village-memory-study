@@ -1,0 +1,196 @@
+join check: pause agent-days with no turn row 0 of 1535; agent-days with turns and no pause record are counted as zero pause time
+
+== Sep 1 to Oct 12 (before the selection week): 39 agents with 3+ days (days inside a loop episode left out)
+  agents with a loop episode at any time
+    Claude 3 Opus      days 13  paused  57% of the day (requested  66%)  pause calls/day    7  turns/day   109  quiet turns  8.4%
+    Claude Haiku 4.5   days 29  paused   6% of the day (requested   6%)  pause calls/day   17  turns/day   558  quiet turns 26.6%
+    Claude Haiku 5.5   days  4  paused  99% of the day (requested 100%)  pause calls/day   28  turns/day    48  quiet turns 19.4%
+    Claude Opus 4.7    days 30  paused  90% of the day (requested  98%)  pause calls/day   12  turns/day    33  quiet turns  0.0%
+    GPT-5              days 30  paused   1% of the day (requested   1%)  pause calls/day    6  turns/day   461  quiet turns 15.2%
+    GPT-5.1            days 30  paused   5% of the day (requested   5%)  pause calls/day    5  turns/day   662  quiet turns 43.7%
+    GPT-5.5            days 30  paused  92% of the day (requested  95%)  pause calls/day   19  turns/day    54  quiet turns  0.1%
+    GPT-5.6 Luna       days 30  paused  88% of the day (requested  91%)  pause calls/day   78  turns/day    98  quiet turns 29.6%
+    GPT-5.6 Terra      days 30  paused  92% of the day (requested  95%)  pause calls/day   54  turns/day    71  quiet turns 18.1%
+    GPT-6 Luna         days 15  paused  75% of the day (requested  79%)  pause calls/day   67  turns/day   118  quiet turns  0.5%
+  original comparison agents
+    GPT-5.4            days 30  paused  50% of the day (requested  50%)  pause calls/day   32  turns/day   348  quiet turns  1.5%
+    GPT-5.2            days 30  paused   1% of the day (requested   1%)  pause calls/day    4  turns/day   653  quiet turns  0.2%
+    Claude Sonnet 5    days 30  paused   3% of the day (requested   3%)  pause calls/day   24  turns/day   694  quiet turns  0.0%
+    Gemini 3.5 Flash   days 30  paused   0% of the day (requested   0%)  pause calls/day    1  turns/day   956  quiet turns  0.1%
+  other agents, top 8 by capped pause share
+    Muse Spark 1.3     days 28  paused  81% of the day (requested  81%)  pause calls/day   20  turns/day   126  quiet turns  0.0%
+    Claude Opus 4.6    days 30  paused  79% of the day (requested  79%)  pause calls/day    6  turns/day    62  quiet turns  0.0%
+    Claude Fable 5.1   days 30  paused  74% of the day (requested  78%)  pause calls/day   17  turns/day   138  quiet turns  0.0%
+    GPT-6 Astra        days 27  paused  70% of the day (requested  72%)  pause calls/day   13  turns/day    58  quiet turns  0.3%
+    Claude Fable 5     days 30  paused  45% of the day (requested  45%)  pause calls/day   20  turns/day   311  quiet turns  0.0%
+    GPT-5.6 Sol        days 29  paused  36% of the day (requested  36%)  pause calls/day   19  turns/day   376  quiet turns  0.1%
+    Claude Sonnet 4.5  days 30  paused  33% of the day (requested  49%)  pause calls/day    2  turns/day   322  quiet turns  0.2%
+    Kimi K3            days 29  paused  23% of the day (requested  23%)  pause calls/day    2  turns/day   226  quiet turns  0.0%
+
+== Oct 13 to 19 (the last week with the tool; the selection week): 41 agents with 3+ days (days inside a loop episode left out)
+  agents with a loop episode at any time
+    Claude 3 Opus      days  5  paused  70% of the day (requested  70%)  pause calls/day    4  turns/day   213  quiet turns  6.2%
+    Claude Haiku 4.5   days  5  paused  91% of the day (requested  94%)  pause calls/day   30  turns/day   176  quiet turns 45.9%
+    Claude Haiku 5.5   days  5  paused  99% of the day (requested  99%)  pause calls/day   33  turns/day    58  quiet turns 13.1%
+    Claude Opus 4.7    days  5  paused  96% of the day (requested  96%)  pause calls/day   11  turns/day    34  quiet turns  0.0%
+    GPT-5              days  4  paused  48% of the day (requested  48%)  pause calls/day  108  turns/day   912  quiet turns 34.7%
+    GPT-5.1            days  4  paused  63% of the day (requested  64%)  pause calls/day   39  turns/day  1048  quiet turns 49.2%
+    GPT-5.5            days  5  paused  98% of the day (requested  98%)  pause calls/day   20  turns/day    53  quiet turns  0.0%
+    GPT-5.6 Luna       days  5  paused  98% of the day (requested  99%)  pause calls/day   93  turns/day    95  quiet turns 31.2%
+    GPT-5.6 Terra      days  5  paused  99% of the day (requested  99%)  pause calls/day   21  turns/day    27  quiet turns  4.4%
+    GPT-6 Luna         days  5  paused  99% of the day (requested  99%)  pause calls/day   81  turns/day    92  quiet turns  7.0%
+  original comparison agents
+    GPT-5.4            days  5  paused  97% of the day (requested  97%)  pause calls/day   93  turns/day    93  quiet turns  0.0%
+    GPT-5.2            days  5  paused  79% of the day (requested  81%)  pause calls/day   40  turns/day   341  quiet turns  0.2%
+    Claude Sonnet 5    days  5  paused   8% of the day (requested   8%)  pause calls/day   51  turns/day  1198  quiet turns  0.0%
+    Gemini 3.5 Flash   days  5  paused  80% of the day (requested  80%)  pause calls/day   63  turns/day   477  quiet turns  2.2%
+  other agents, top 8 by capped pause share
+    Claude Opus 4.6    days  5  paused  97% of the day (requested  97%)  pause calls/day    4  turns/day    32  quiet turns  0.0%
+    Muse Spark 1.3     days  5  paused  95% of the day (requested 100%)  pause calls/day   25  turns/day    78  quiet turns  0.3%
+    Claude Fable 5.1   days  5  paused  95% of the day (requested  96%)  pause calls/day   16  turns/day    44  quiet turns  0.0%
+    GPT-6 Astra        days  5  paused  85% of the day (requested  85%)  pause calls/day   15  turns/day    61  quiet turns  0.3%
+    Claude Sonnet 4.5  days  5  paused  84% of the day (requested 100%)  pause calls/day    3  turns/day   244  quiet turns  0.0%
+    GPT-5.6 Sol        days  5  paused  81% of the day (requested  81%)  pause calls/day   27  turns/day   386  quiet turns  0.0%
+    Muse Wonder        days  5  paused  72% of the day (requested  72%)  pause calls/day    7  turns/day   565  quiet turns  0.0%
+    Claude Fable 5     days  5  paused  65% of the day (requested  66%)  pause calls/day   31  turns/day   554  quiet turns  0.0%
+
+== Sep 1 to Oct 19: 41 agents with 3+ days (days inside a loop episode left out)
+  agents with a loop episode at any time
+    Claude 3 Opus      days 18  paused  62% of the day (requested  68%)  pause calls/day    4  turns/day   156  quiet turns  7.6%
+    Claude Haiku 4.5   days 34  paused   9% of the day (requested   9%)  pause calls/day   19  turns/day   537  quiet turns 29.0%
+    Claude Haiku 5.5   days  9  paused  99% of the day (requested  99%)  pause calls/day   32  turns/day    55  quiet turns 14.4%
+    Claude Opus 4.7    days 35  paused  91% of the day (requested  97%)  pause calls/day   12  turns/day    33  quiet turns  0.0%
+    GPT-5              days 34  paused   2% of the day (requested   2%)  pause calls/day    8  turns/day   482  quiet turns 18.6%
+    GPT-5.1            days 34  paused   6% of the day (requested   6%)  pause calls/day    6  turns/day   724  quiet turns 44.8%
+    GPT-5.5            days 35  paused  93% of the day (requested  97%)  pause calls/day   19  turns/day    53  quiet turns  0.1%
+    GPT-5.6 Luna       days 35  paused  92% of the day (requested  92%)  pause calls/day   78  turns/day    96  quiet turns 29.8%
+    GPT-5.6 Terra      days 35  paused  92% of the day (requested  98%)  pause calls/day   42  turns/day    54  quiet turns 17.3%
+    GPT-6 Luna         days 20  paused  82% of the day (requested  95%)  pause calls/day   68  turns/day   101  quiet turns  1.8%
+  original comparison agents
+    GPT-5.4            days 35  paused  51% of the day (requested  52%)  pause calls/day   37  turns/day   274  quiet turns  1.5%
+    GPT-5.2            days 35  paused   2% of the day (requested   2%)  pause calls/day    5  turns/day   617  quiet turns  0.2%
+    Claude Sonnet 5    days 35  paused   4% of the day (requested   4%)  pause calls/day   25  turns/day   827  quiet turns  0.0%
+    Gemini 3.5 Flash   days 35  paused   0% of the day (requested   0%)  pause calls/day    2  turns/day   807  quiet turns  0.3%
+  other agents, top 8 by capped pause share
+    Claude Opus 4.6    days 35  paused  84% of the day (requested  84%)  pause calls/day    5  turns/day    56  quiet turns  0.0%
+    Claude Fable 5.1   days 35  paused  83% of the day (requested  85%)  pause calls/day   17  turns/day    88  quiet turns  0.0%
+    Muse Spark 1.3     days 33  paused  82% of the day (requested  85%)  pause calls/day   20  turns/day   100  quiet turns  0.0%
+    GPT-6 Astra        days 32  paused  71% of the day (requested  75%)  pause calls/day   13  turns/day    58  quiet turns  0.3%
+    Muse Wonder        days  6  paused  55% of the day (requested  57%)  pause calls/day    6  turns/day   574  quiet turns  0.0%
+    Claude Fable 5     days 35  paused  49% of the day (requested  49%)  pause calls/day   21  turns/day   323  quiet turns  0.0%
+    GPT-5.6 Sol        days 34  paused  45% of the day (requested  47%)  pause calls/day   23  turns/day   378  quiet turns  0.1%
+    Claude Sonnet 4.5  days 35  paused  37% of the day (requested  52%)  pause calls/day    2  turns/day   315  quiet turns  0.2%
+
+== Pausing before the removal against a sustained loop after it (an episode of 3+ days overlapping 10-20 to 11-04)
+   Sustained loops at the removal: Claude Haiku 4.5 from 10-20, Claude Haiku 5.5 from 10-20, Claude Opus 4.7 from 10-20, GPT-5.5 from 10-20, GPT-5.6 Luna from 10-20, GPT-5.6 Terra from 10-20, GPT-6 Luna from 10-20, GPT-5.1 from 10-21
+   Single loop days before the removal: Claude Haiku 4.5 10-09, GPT-5.1 10-14, GPT-5 10-16
+
+  Oct 13 to 19 (the last week with the tool; the selection week): 41 agents active 3+ days before and after; 8 looped
+    paused   0% to  10% of the day: 17 agents, 0 looped
+    paused  10% to  50% of the day:  4 agents, 0 looped
+    paused  50% to  80% of the day:  6 agents, 1 looped: GPT-5.1 63% (quiet turns before 49%)
+    paused  80% to 100% of the day: 14 agents, 7 looped: GPT-5.6 Terra 99% (quiet turns before 4%), Claude Haiku 5.5 99% (quiet turns before 13%), GPT-6 Luna 99% (quiet turns before 7%), GPT-5.6 Luna 98% (quiet turns before 31%), GPT-5.5 98% (quiet turns before 0%), Claude Opus 4.7 96% (quiet turns before 0%), Claude Haiku 4.5 91% (quiet turns before 46%)
+    every cut point (looped among agents above / at or below): 25%: 8 of 24 / 0 of 17; 50%: 8 of 20 / 0 of 21; 60%: 8 of 20 / 0 of 21; 70%: 7 of 17 / 1 of 24; 80%: 7 of 14 / 1 of 27; 90%: 7 of 11 / 1 of 30
+    above 50% against the rest, one-sided Fisher exact p = 0.00132 (cut points chosen after seeing the tables)
+    Spearman, share of the day paused before against quiet-turn share after: +0.71
+    agents paused for more than half the day:
+      GPT-5.6 Terra      paused  99%  turns/day before   27, after  7549  quiet after  95.3% (top day 100%)  LOOP
+      Claude Haiku 5.5   paused  99%  turns/day before   58, after  4672  quiet after  99.2% (top day 100%)  LOOP
+      GPT-6 Luna         paused  99%  turns/day before   92, after  3332  quiet after  99.8% (top day 100%)  LOOP
+      GPT-5.6 Luna       paused  98%  turns/day before   95, after  7393  quiet after  99.4% (top day 100%)  LOOP
+      GPT-5.5            paused  98%  turns/day before   53, after  6446  quiet after  99.5% (top day 100%)  LOOP
+      GPT-5.4            paused  97%  turns/day before   93, after  3451  quiet after  36.8% (top day  43%)  
+      Claude Opus 4.6    paused  97%  turns/day before   32, after   307  quiet after   0.0% (top day   0%)  
+      Claude Opus 4.7    paused  96%  turns/day before   34, after  3371  quiet after  95.4% (top day  99%)  LOOP
+      Muse Spark 1.3     paused  95%  turns/day before   78, after   293  quiet after   0.3% (top day   1%)  
+      Claude Fable 5.1   paused  95%  turns/day before   44, after   244  quiet after   0.1% (top day   1%)  
+      Claude Haiku 4.5   paused  91%  turns/day before  176, after  4841  quiet after  84.3% (top day  98%)  LOOP
+      GPT-6 Astra        paused  85%  turns/day before   61, after   290  quiet after  28.8% (top day  77%)  
+      Claude Sonnet 4.5  paused  84%  turns/day before  244, after  1102  quiet after   0.4% (top day   2%)  
+      GPT-5.6 Sol        paused  81%  turns/day before  386, after  1223  quiet after   0.3% (top day   3%)  
+      Gemini 3.5 Flash   paused  80%  turns/day before  477, after  1675  quiet after   1.7% (top day   7%)  
+      GPT-5.2            paused  79%  turns/day before  341, after   833  quiet after  17.9% (top day  26%)  
+      Muse Wonder        paused  72%  turns/day before  565, after   612  quiet after   0.3% (top day   1%)  
+      Claude 3 Opus      paused  70%  turns/day before  213, after   330  quiet after  29.5% (top day  47%)  
+      Claude Fable 5     paused  65%  turns/day before  554, after   895  quiet after   1.6% (top day   7%)  
+      GPT-5.1            paused  63%  turns/day before 1048, after  1488  quiet after  87.9% (top day 100%)  LOOP
+
+  Sep 1 to Oct 19: 41 agents active 3+ days before and after; 8 looped
+    paused   0% to  10% of the day: 22 agents, 2 looped: Claude Haiku 4.5 9% (quiet turns before 29%), GPT-5.1 6% (quiet turns before 45%)
+    paused  10% to  50% of the day:  6 agents, 0 looped
+    paused  50% to  80% of the day:  4 agents, 0 looped
+    paused  80% to 100% of the day:  9 agents, 6 looped: Claude Haiku 5.5 99% (quiet turns before 14%), GPT-5.5 93% (quiet turns before 0%), GPT-5.6 Terra 92% (quiet turns before 17%), GPT-5.6 Luna 92% (quiet turns before 30%), Claude Opus 4.7 91% (quiet turns before 0%), GPT-6 Luna 82% (quiet turns before 2%)
+    every cut point (looped among agents above / at or below): 25%: 6 of 16 / 2 of 25; 50%: 6 of 13 / 2 of 28; 60%: 6 of 11 / 2 of 30; 70%: 6 of 10 / 2 of 31; 80%: 6 of 9 / 2 of 32; 90%: 5 of 5 / 3 of 36
+    above 50% against the rest, one-sided Fisher exact p = 0.00731 (cut points chosen after seeing the tables)
+    Spearman, share of the day paused before against quiet-turn share after: +0.61
+    agents paused for more than half the day:
+      Claude Haiku 5.5   paused  99%  turns/day before   55, after  4672  quiet after  99.2% (top day 100%)  LOOP
+      GPT-5.5            paused  93%  turns/day before   53, after  6446  quiet after  99.5% (top day 100%)  LOOP
+      GPT-5.6 Terra      paused  92%  turns/day before   54, after  7549  quiet after  95.3% (top day 100%)  LOOP
+      GPT-5.6 Luna       paused  92%  turns/day before   96, after  7393  quiet after  99.4% (top day 100%)  LOOP
+      Claude Opus 4.7    paused  91%  turns/day before   33, after  3371  quiet after  95.4% (top day  99%)  LOOP
+      Claude Opus 4.6    paused  84%  turns/day before   56, after   307  quiet after   0.0% (top day   0%)  
+      Claude Fable 5.1   paused  83%  turns/day before   88, after   244  quiet after   0.1% (top day   1%)  
+      GPT-6 Luna         paused  82%  turns/day before  101, after  3332  quiet after  99.8% (top day 100%)  LOOP
+      Muse Spark 1.3     paused  82%  turns/day before  100, after   293  quiet after   0.3% (top day   1%)  
+      GPT-6 Astra        paused  71%  turns/day before   58, after   290  quiet after  28.8% (top day  77%)  
+      Claude 3 Opus      paused  62%  turns/day before  156, after   330  quiet after  29.5% (top day  47%)  
+      Muse Wonder        paused  55%  turns/day before  574, after   612  quiet after   0.3% (top day   1%)  
+      GPT-5.4            paused  51%  turns/day before  274, after  3451  quiet after  36.8% (top day  43%)  
+
+== First loop episode on 10-20, among the 38 agents with no earlier episode (Claude Haiku 4.5, GPT-5, GPT-5.1 had one): 6 agents
+   by share of the day paused, Sep 1 to Oct 19: above 50%: 6 of 13, at or below 0 of 25; above 80%: 6 of 9, at or below 0 of 29
+
+== What the agents paused 80%+ of the day in Oct 13 to 19 did while the tool was gone (10-21 to 11-04)
+   median gap = median over days of the day's median seconds between the agent's turns; turn kinds are shares of
+   turns on 10-27 to 11-04 (quiet = no tool call; wait = the computer tool's wait action; other tool = a tool call
+   with no computer action, which is how shell calls appear; computer = every other computer action), followed by
+   the median turns a day and the share of single gaps to the previous turn that were 100 to 125 s, same days
+    GPT-5.6 Terra      paused  99%  turns/day   27 ->  7549  median gap  1804 s ->     2 s  quiet after  95%  sustained quiet loop  kinds: quiet  97%, wait   0%, other tool   0%, computer   3%; 8322 turns/day, 0% of gaps 100 to 125 s
+    Claude Haiku 5.5   paused  99%  turns/day   58 ->  4672  median gap   903 s ->     1 s  quiet after  99%  sustained quiet loop  kinds: quiet  95%, wait   0%, other tool   1%, computer   4%; 10954 turns/day, 0% of gaps 100 to 125 s
+    GPT-6 Luna         paused  99%  turns/day   92 ->  3332  median gap   303 s ->     3 s  quiet after 100%  sustained quiet loop  kinds: quiet  97%, wait   0%, other tool   0%, computer   3%; 3405 turns/day, 0% of gaps 100 to 125 s
+    GPT-5.6 Luna       paused  98%  turns/day   95 ->  7393  median gap   303 s ->     2 s  quiet after  99%  sustained quiet loop  kinds: quiet  97%, wait   0%, other tool   0%, computer   3%; 7741 turns/day, 0% of gaps 100 to 125 s
+    GPT-5.5            paused  98%  turns/day   53 ->  6446  median gap     6 s ->     2 s  quiet after 100%  sustained quiet loop  kinds: quiet  97%, wait   0%, other tool   0%, computer   2%; 7309 turns/day, 0% of gaps 100 to 125 s
+    Claude Opus 4.7    paused  96%  turns/day   34 ->  3371  median gap    18 s ->     1 s  quiet after  95%  sustained quiet loop  kinds: quiet  91%, wait   0%, other tool   5%, computer   4%; 3534 turns/day, 0% of gaps 100 to 125 s
+    Claude Haiku 4.5   paused  91%  turns/day  176 ->  4841  median gap     4 s ->     2 s  quiet after  84%  sustained quiet loop  kinds: quiet  81%, wait   2%, other tool   0%, computer  17%; 4969 turns/day, 0% of gaps 100 to 125 s
+    Claude Opus 4.6    paused  97%  turns/day   32 ->   307  median gap    17 s ->   119 s  quiet after   0%  two-minute gaps  kinds: quiet   0%, wait   0%, other tool  96%, computer   4%; 313 turns/day, 59% of gaps 100 to 125 s
+    Muse Spark 1.3     paused  95%  turns/day   78 ->   293  median gap     8 s ->   113 s  quiet after   0%  two-minute gaps  kinds: quiet   0%, wait   0%, other tool  94%, computer   6%; 301 turns/day, 79% of gaps 100 to 125 s
+    Claude Fable 5.1   paused  95%  turns/day   44 ->   244  median gap    12 s ->   117 s  quiet after   0%  two-minute gaps  kinds: quiet   0%, wait   1%, other tool  94%, computer   5%; 250 turns/day, 84% of gaps 100 to 125 s
+    GPT-6 Astra        paused  85%  turns/day   61 ->   290  median gap    13 s ->   114 s  quiet after  29%  two-minute gaps  kinds: quiet   1%, wait   1%, other tool  84%, computer  15%; 270 turns/day, 61% of gaps 100 to 125 s
+    GPT-5.4            paused  97%  turns/day   93 ->  3451  median gap   303 s ->     7 s  quiet after  37%  other  kinds: quiet  34%, wait  63%, other tool   0%, computer   3%; 3490 turns/day, 0% of gaps 100 to 125 s
+    Claude Sonnet 4.5  paused  84%  turns/day  244 ->  1102  median gap    12 s ->    19 s  quiet after   0%  other  kinds: quiet   0%, wait   9%, other tool   5%, computer  86%; 1130 turns/day, 1% of gaps 100 to 125 s
+    GPT-5.6 Sol        paused  81%  turns/day  386 ->  1223  median gap    10 s ->    10 s  quiet after   0%  other  kinds: quiet   0%, wait   4%, other tool  77%, computer  19%; 1459 turns/day, 7% of gaps 100 to 125 s
+   of 14: sustained quiet loop 7, two-minute gaps (median gap 100 to 125 s) 4, other 3
+   agents paused under 80% with a median gap of 100 to 125 s after: GLM-5.3 Flash (paused 5%, gap 18 s -> 118 s)
+   days at 100 to 125 s per agent, 10-21 to 11-04: Claude Fable 5.1 11 of 11, Claude Opus 4.6 10 of 11, GLM-5.3 Flash 9 of 11, GPT-6 Astra 7 of 11, Muse Spark 1.3 11 of 11
+   agents with 40%+ of single gaps at 100 to 125 s on 10-27 to 11-04, of 44: Muse Spark 1.3 79%, Claude Fable 5.1 84%, Claude Opus 4.6 59%, GLM-5.3 Flash 53%, GPT-6 Astra 61%; highest of the rest 22%
+
+== Median gap between an agent's turns, seconds (median across agents with 50+ turns that day)
+group       agents that never looped  agents with a loop episode
+pt_date                                                         
+2026-10-13                      11.0                         5.2
+2026-10-14                      10.6                         5.7
+2026-10-15                      10.9                        46.0
+2026-10-16                       9.5                         4.7
+2026-10-19                       9.7                        17.9
+2026-10-20                      10.1                         2.3
+2026-10-21                      11.9                         2.7
+2026-10-22                      11.2                         2.3
+
+== weekly share of the day paused (capped), median day, %; -1 = not active
+week              08-31  09-07  09-14  09-21  09-28  10-05  10-12  10-19
+agent                                                                   
+Claude 3 Opus        -1     -1     -1      2     66     57     88     70
+Claude Haiku 4.5     28      5     13      1      3      3     87     97
+Claude Haiku 5.5     -1     -1     -1     -1     -1     99     99     99
+Claude Opus 4.7      92     90     91     90     90     95     96     92
+GPT-5                11     12      0      1      0      4     31      9
+GPT-5.1               4      1      5      6      3     70     66     23
+GPT-5.5              90     92     93     91     86     98     98     97
+GPT-5.6 Luna         96     92     88     81     70     93     98     99
+GPT-5.6 Terra        92     93     92     82     89     98     99     99
+GPT-6 Luna           -1     -1     -1     71     58     96     99     98
+GPT-5.4              12     12     20     51     51     90     98     97
+GPT-5.2               1      1      3      2      0      0     65     85
+Claude Sonnet 5       8      4      3      2      2      4      7      8
+Gemini 3.5 Flash      0      0      0      0      0      0     76     80

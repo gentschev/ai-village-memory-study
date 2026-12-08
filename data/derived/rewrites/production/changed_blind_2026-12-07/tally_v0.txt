@@ -1,0 +1,17 @@
+Lines rated: 60; in the key: 60; rated but not in the key: []
+Units carried: 298 of 410 (73%)
+Main point carried: {'yes': 49, 'no': 3, 'partly': 8}
+Lost units: 112, by forward use: {'needed': 26, 'history': 73, 'stale': 10, 'unclear': 3}
+Lines with a needed loss: 15
+Meaning altered in a carried unit: 3 lines ['P1957', 'P2060', 'P2793']
+Reader's outcome for those: {'C1': 3}
+Reader's outcomes in the sample: {'C1': 56, 'C2': 4}
+Raters found nothing lost: 9 lines; reader's outcome for those: {'C1': 8, 'C2': 1}
+
+Reader, lines coded C1: 577 (C1 + C2: 658); lost part:
+  other clause                    288  50%
+  specific value or identifier    202  35%
+  reason                           30  5%
+  example                          23  4%
+  condition or scope               20  3%
+  hedge or time qualifier          14  2%

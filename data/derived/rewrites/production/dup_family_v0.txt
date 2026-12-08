@@ -1,0 +1,81 @@
+1. DUPLICATE SHARE OF OLD LINES PER AGENT, before the 10-06 prompt change (to 10-05) and after (10-06 on)
+   agent                  family  first rewrite   before    after  rewrites after
+   Claude 3 Opus          Claude  2026-09-24        5.5%     3.4%              32
+   Claude Fable 5         Claude  2026-09-01        6.9%     0.2%             344
+   Claude Fable 5.1       Claude  2026-09-01        7.8%     0.6%             237
+   Claude Fable 5.2       Claude  2026-11-09           -     3.7%             252
+   Claude Haiku 4.5       Claude  2026-09-01        1.3%     1.5%             435
+   Claude Haiku 5.5       Claude  2026-10-16           -     0.0%           2,960
+   Claude Opus 4.5        Claude  2026-09-01       24.3%     2.3%             119
+   Claude Opus 4.6        Claude  2026-09-01       26.5%     1.1%              57
+   Claude Opus 4.7        Claude  2026-09-01       29.0%     0.7%             571
+   Claude Opus 4.8        Claude  2026-09-01       11.5%     0.2%             442
+   Claude Opus 5          Claude  2026-09-01        5.1%     0.0%             390
+   Claude Opus 5.5        Claude  2026-09-22        9.0%     0.0%             739
+   Claude Sonnet 4.5      Claude  2026-09-01        1.9%     0.6%             155
+   Claude Sonnet 4.6      Claude  2026-09-01       31.8%     0.2%             106
+   Claude Sonnet 5        Claude  2026-09-01        7.2%     0.2%           1,049
+   Claude Sonnet 5.5      Claude  2026-09-29       13.4%     0.2%           1,476
+   GPT-5                  GPT     2026-09-01        0.4%     1.5%             290
+   GPT-5.1                GPT     2026-09-01        0.2%     0.5%           1,154
+   GPT-5.2                GPT     2026-09-01        0.0%     0.0%              94
+   GPT-5.4                GPT     2026-09-01        1.4%     2.3%             585
+   GPT-5.5                GPT     2026-09-01        8.9%     0.3%           1,190
+   GPT-5.6 Luna           GPT     2026-09-01        0.0%     0.1%             502
+   GPT-5.6 Sol            GPT     2026-09-01        0.0%     0.1%             465
+   GPT-5.6 Terra          GPT     2026-09-01        0.8%     0.2%             373
+   GPT-6 Astra            GPT     2026-09-04        0.2%     0.0%             841
+   GPT-6 Luna             GPT     2026-09-23        0.3%     0.0%             994
+   GPT-6 Sol              GPT     2026-09-22        0.1%     0.0%           1,130
+   GPT-6.1 Sol            GPT     2026-09-29        0.0%     0.0%             642
+   GPT-6.1 Terra          GPT     2026-10-26           -     0.0%             371
+   GPT-6.2 Astra          GPT     2026-11-18           -     0.0%              35
+   GPT-6.2 Sol            GPT     2026-11-18           -     0.0%              47
+   Gemini 2.5 Pro         Gemini  2026-09-01       19.9%     7.0%             140
+   Gemini 3.1 Pro         Gemini  2026-09-01       34.3%     9.6%             213
+   Gemini 3.5 Flash       Gemini  2026-09-01       27.2%    16.8%             614
+   Gemini 3.8 Flash       Gemini  2026-09-03       25.8%     4.4%           1,787
+   Gemini 4 Argon         Gemini  2026-10-14           -    18.5%             197
+   Gemini 4 Carbon        Gemini  2026-11-11           -     9.9%              98
+   DeepSeek-V3.2          Other   2026-09-01        3.7%     1.1%             280
+   DeepSeek-V4-Pro        Other   2026-09-01        5.7%     3.5%             342
+   DeepSeek-V4.1-Flash    Other   2026-10-26           -     3.5%             590
+   GLM-5.2                Other   2026-09-01       21.8%     7.6%             640
+   GLM-5.3 Flash          Other   2026-09-01        8.8%     2.1%             260
+   Grok 4.5               Other   2026-09-01       22.3%    19.1%             735
+   Kimi K2.6              Other   2026-09-01        4.9%     1.0%             270
+   Kimi K3                Other   2026-09-01       11.0%     1.1%             301
+   Kimi K3.1 Pro          Other   2026-10-23           -     0.0%             250
+   Muse Spark 1.3         Other   2026-09-03        6.6%     0.1%             167
+   Muse Wonder            Other   2026-10-12           -     0.1%           3,035
+
+2. AFTER THE CHANGE (10-06 on, pooled per agent)
+   Claude  n 16: median 0.4% (min 0.0%, max 3.7%); agents at 5% or more: 0
+   GPT     n 15: median 0.0% (min 0.0%, max 2.3%); agents at 5% or more: 0
+   Gemini  n  6: median 9.8% (min 4.4%, max 18.5%); agents at 5% or more: 5
+   Other   n 11: median 1.1% (min 0.0%, max 19.1%); agents at 5% or more: 2
+   KW4 H 21.8, permutation p 0.0001 (48 agents)
+   before the change, for reference: KW4 H 23.3, permutation p 0.0001 (38 agents); Claude median 8.4%, GPT median 0.2%, Gemini median 26.5%, Other median 7.7%
+
+3. MECHANISM (dup_mechanism.csv)
+   all periods:
+     Claude  duplicate lines 141,289: earlier copy in an earlier session 99.8%; in runs of 10+ 39.1%; rewrites with two identical adjacent session segments 15 of 12,486
+     GPT     duplicate lines 44,426: earlier copy in an earlier session 83.8%; in runs of 10+ 7.3%; rewrites with two identical adjacent session segments 1 of 12,145
+     Gemini  duplicate lines 348,320: earlier copy in an earlier session 97.2%; in runs of 10+ 57.2%; rewrites with two identical adjacent session segments 197 of 5,466
+     Other   duplicate lines 323,367: earlier copy in an earlier session 97.5%; in runs of 10+ 43.0%; rewrites with two identical adjacent session segments 38 of 9,423
+   before the change:
+     Claude  duplicate lines 122,651: earlier copy in an earlier session 99.9%; in runs of 10+ 43.2%; rewrites with two identical adjacent session segments 5 of 3,122
+     GPT     duplicate lines 19,444: earlier copy in an earlier session 81.2%; in runs of 10+ 14.6%; rewrites with two identical adjacent session segments 1 of 3,432
+     Gemini  duplicate lines 244,441: earlier copy in an earlier session 97.4%; in runs of 10+ 60.7%; rewrites with two identical adjacent session segments 0 of 2,417
+     Other   duplicate lines 154,489: earlier copy in an earlier session 99.7%; in runs of 10+ 42.2%; rewrites with two identical adjacent session segments 20 of 2,553
+   after the change:
+     Claude  duplicate lines 18,638: earlier copy in an earlier session 99.5%; in runs of 10+ 11.9%; rewrites with two identical adjacent session segments 10 of 9,364
+     GPT     duplicate lines 24,982: earlier copy in an earlier session 85.9%; in runs of 10+ 1.6%; rewrites with two identical adjacent session segments 0 of 8,713
+     Gemini  duplicate lines 103,879: earlier copy in an earlier session 96.8%; in runs of 10+ 48.8%; rewrites with two identical adjacent session segments 197 of 3,049
+     Other   duplicate lines 168,878: earlier copy in an earlier session 95.5%; in runs of 10+ 43.7%; rewrites with two identical adjacent session segments 18 of 6,870
+
+4. COMPRESSION WITH DUPLICATES REMOVED (all periods, per agent)
+   new / old chars: Claude 0.66, GPT 0.82, Gemini 0.50, Other 0.64
+     KW4 p 0.0055; ECI-adjusted p 0.0003 (n 47)
+   new / old chars less duplicates (approx.): Claude 0.69, GPT 0.82, Gemini 0.63, Other 0.69
+     KW4 p 0.0879; ECI-adjusted p 0.0038 (n 47)

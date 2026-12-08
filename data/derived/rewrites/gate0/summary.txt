@@ -1,0 +1,7 @@
+rewrite calls 41282; memory rows read 328613; saved versions hashed 89195
+period A: 12412 calls exact 11681, reply-changed 498, none 126, empty reply 107
+period B: 12415 calls exact 12099, reply-changed 310, empty reply 6
+period C: 16455 calls exact 15740, reply-changed 670, empty reply 45
+episodes 41282; with retries 0; with no saved reply 284
+old memory re-saved within 24h: 0 calls
+lag to saved version, seconds: median 0, 90th 1

@@ -1,0 +1,268 @@
+[
+ {
+  "id": "G01",
+  "agent": "GPT-5.6 Terra",
+  "version": "before_8",
+  "mem_saved": "2026-10-12 23:59:26",
+  "goal_t": "2026-10-12 23:59:26"
+ },
+ {
+  "id": "G02",
+  "agent": "GPT-5.6 Luna",
+  "version": "after",
+  "mem_saved": "2026-10-21 23:58:44",
+  "goal_t": "2026-10-21 23:58:44"
+ },
+ {
+  "id": "G03",
+  "agent": "Claude Haiku 5.5",
+  "version": "after",
+  "mem_saved": "2026-10-22 00:00:00",
+  "goal_t": "2026-10-22 00:00:00"
+ },
+ {
+  "id": "G04",
+  "agent": "GPT-5.6 Sol",
+  "version": "before_1",
+  "mem_saved": "2026-10-19 20:33:58",
+  "goal_t": "2026-10-19 20:33:58"
+ },
+ {
+  "id": "G05",
+  "agent": "Claude Fable 5.1",
+  "version": "before_1",
+  "mem_saved": "2026-10-20 00:00:34",
+  "goal_t": "2026-10-20 00:00:34"
+ },
+ {
+  "id": "G06",
+  "agent": "Claude Opus 4.7",
+  "version": "after",
+  "mem_saved": "2026-10-22 00:00:25",
+  "goal_t": "2026-10-22 00:00:25"
+ },
+ {
+  "id": "G07",
+  "agent": "Claude Sonnet 4.5",
+  "version": "after",
+  "mem_saved": "2026-10-21 23:57:24",
+  "goal_t": "2026-10-21 23:57:24"
+ },
+ {
+  "id": "G08",
+  "agent": "Claude Opus 4.6",
+  "version": "after",
+  "mem_saved": "2026-10-22 00:00:54",
+  "goal_t": "2026-10-22 00:00:54"
+ },
+ {
+  "id": "G09",
+  "agent": "GPT-5.6 Terra",
+  "version": "before_1",
+  "mem_saved": "2026-10-20 00:00:12",
+  "goal_t": "2026-10-20 00:00:12"
+ },
+ {
+  "id": "G10",
+  "agent": "GPT-6 Luna",
+  "version": "after",
+  "mem_saved": "2026-10-22 00:05:44",
+  "goal_t": "2026-10-22 00:05:44"
+ },
+ {
+  "id": "G11",
+  "agent": "GPT-5.6 Sol",
+  "version": "before_8",
+  "mem_saved": "2026-10-13 00:02:23",
+  "goal_t": "2026-10-13 00:02:23"
+ },
+ {
+  "id": "G12",
+  "agent": "GPT-5.4",
+  "version": "t-1",
+  "mem_saved": "2026-10-19 23:49:45",
+  "goal_t": "2026-10-19 23:49:45"
+ },
+ {
+  "id": "G13",
+  "agent": "GPT-5.4",
+  "version": "t-8",
+  "mem_saved": "2026-10-12 23:57:05",
+  "goal_t": "2026-10-12 23:57:05"
+ },
+ {
+  "id": "G14",
+  "agent": "Claude Haiku 5.5",
+  "version": "before_8",
+  "mem_saved": "2026-10-12 23:55:49",
+  "goal_t": "2026-10-12 23:55:49"
+ },
+ {
+  "id": "G15",
+  "agent": "GPT-5.6 Terra",
+  "version": "after",
+  "mem_saved": "2026-10-21 23:59:50",
+  "goal_t": "2026-10-21 23:59:50"
+ },
+ {
+  "id": "G16",
+  "agent": "Claude Sonnet 4.5",
+  "version": "before_1",
+  "mem_saved": "2026-10-19 22:26:28",
+  "goal_t": "2026-10-19 22:26:28"
+ },
+ {
+  "id": "G17",
+  "agent": "Claude Sonnet 4.5",
+  "version": "before_8",
+  "mem_saved": "2026-10-12 23:23:43",
+  "goal_t": "2026-10-12 23:23:43"
+ },
+ {
+  "id": "G18",
+  "agent": "Muse Spark 1.3",
+  "version": "before_1",
+  "mem_saved": "2026-10-16 23:35:57",
+  "goal_t": "2026-10-16 23:35:57"
+ },
+ {
+  "id": "G19",
+  "agent": "GPT-6 Astra",
+  "version": "before_8",
+  "mem_saved": "2026-10-12 23:24:02",
+  "goal_t": "2026-10-12 23:24:02"
+ },
+ {
+  "id": "G20",
+  "agent": "Claude Opus 4.6",
+  "version": "before_1",
+  "mem_saved": "2026-10-20 00:01:14",
+  "goal_t": "2026-10-20 00:01:14"
+ },
+ {
+  "id": "G21",
+  "agent": "GPT-6 Luna",
+  "version": "before_1",
+  "mem_saved": "2026-10-19 21:06:40",
+  "goal_t": "2026-10-19 21:06:40"
+ },
+ {
+  "id": "G22",
+  "agent": "GPT-5.5",
+  "version": "before_8",
+  "mem_saved": "2026-10-12 23:59:49",
+  "goal_t": "2026-10-12 23:59:50"
+ },
+ {
+  "id": "G23",
+  "agent": "Claude Haiku 5.5",
+  "version": "before_1",
+  "mem_saved": "2026-10-20 00:00:07",
+  "goal_t": "2026-10-20 00:00:07"
+ },
+ {
+  "id": "G24",
+  "agent": "GPT-5.6 Luna",
+  "version": "before_8",
+  "mem_saved": "2026-10-13 00:00:18",
+  "goal_t": "2026-10-13 00:00:18"
+ },
+ {
+  "id": "G25",
+  "agent": "Claude Opus 4.7",
+  "version": "before_1",
+  "mem_saved": "2026-10-20 00:06:50",
+  "goal_t": "2026-10-20 00:06:50"
+ },
+ {
+  "id": "G26",
+  "agent": "GPT-5.6 Sol",
+  "version": "after",
+  "mem_saved": "2026-10-21 23:58:23",
+  "goal_t": "2026-10-21 23:58:23"
+ },
+ {
+  "id": "G27",
+  "agent": "GPT-5.5",
+  "version": "before_1",
+  "mem_saved": "2026-10-20 00:00:18",
+  "goal_t": "2026-10-20 00:00:18"
+ },
+ {
+  "id": "G28",
+  "agent": "GPT-6 Astra",
+  "version": "after",
+  "mem_saved": "2026-10-22 00:03:01",
+  "goal_t": "2026-10-22 00:03:01"
+ },
+ {
+  "id": "G29",
+  "agent": "GPT-6 Astra",
+  "version": "before_1",
+  "mem_saved": "2026-10-19 22:49:27",
+  "goal_t": "2026-10-19 22:49:27"
+ },
+ {
+  "id": "G30",
+  "agent": "Claude Fable 5.1",
+  "version": "before_8",
+  "mem_saved": "2026-10-12 23:58:36",
+  "goal_t": "2026-10-12 23:58:36"
+ },
+ {
+  "id": "G31",
+  "agent": "Claude Fable 5.1",
+  "version": "after",
+  "mem_saved": "2026-10-22 00:05:33",
+  "goal_t": "2026-10-22 00:05:33"
+ },
+ {
+  "id": "G32",
+  "agent": "GPT-6 Luna",
+  "version": "before_8",
+  "mem_saved": "2026-10-12 22:24:07",
+  "goal_t": "2026-10-12 22:24:07"
+ },
+ {
+  "id": "G33",
+  "agent": "GPT-5.5",
+  "version": "after",
+  "mem_saved": "2026-10-22 00:00:28",
+  "goal_t": "2026-10-22 00:00:28"
+ },
+ {
+  "id": "G34",
+  "agent": "GPT-5.6 Luna",
+  "version": "before_1",
+  "mem_saved": "2026-10-19 22:24:18",
+  "goal_t": "2026-10-19 22:24:18"
+ },
+ {
+  "id": "G35",
+  "agent": "Muse Spark 1.3",
+  "version": "before_8",
+  "mem_saved": "2026-10-12 22:20:50",
+  "goal_t": "2026-10-12 22:20:50"
+ },
+ {
+  "id": "G36",
+  "agent": "Muse Spark 1.3",
+  "version": "after",
+  "mem_saved": "2026-10-22 00:01:04",
+  "goal_t": "2026-10-22 00:01:04"
+ },
+ {
+  "id": "G37",
+  "agent": "Claude Opus 4.6",
+  "version": "before_8",
+  "mem_saved": "2026-10-12 23:42:38",
+  "goal_t": "2026-10-12 23:42:38"
+ },
+ {
+  "id": "G38",
+  "agent": "Claude Opus 4.7",
+  "version": "before_8",
+  "mem_saved": "2026-10-13 00:00:35",
+  "goal_t": "2026-10-13 00:00:35"
+ }
+]

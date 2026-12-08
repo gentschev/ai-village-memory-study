@@ -1,0 +1,99 @@
+accepted rewrites 39520; breadth lines matched 2195 of 2195
+
+PART 1. Their rule in their units (distinct old lines of 25+ characters per rewrite)
+  published by them (all consecutive versions through mid-September): verbatim 76.5%, paraphrase 8.4%, lost 15.1%
+  period A   lines  3,846,185: verbatim  48.2%  paraphrase  20.3%  lost  31.5%
+  period B   lines  4,625,012: verbatim  49.6%  paraphrase  15.1%  lost  35.3%
+  period C   lines  6,255,236: verbatim  53.5%  paraphrase  14.0%  lost  32.5%
+  period all lines 14,726,433: verbatim  50.9%  paraphrase  16.0%  lost  33.1%
+  per agent, their lost share: min 10%, median 35%, max 73% (48 agents)
+
+PART 2. Our units (every old line occurrence). Rows: this study; columns: their rule
+
+  period A: 5,457,311 line occurrences (reader-pool rows are weighted sample estimates)
+    share of all lines           verbatim paraphrase       lost      short      total
+    same (script)                   43.0%       0.9%       0.0%       1.1%      45.0%
+    same (reader)                    2.7%       8.7%       6.9%       3.8%      22.0%
+    updated                          0.0%       2.1%       3.3%       0.1%       5.5%
+    changed                          0.0%       2.8%       9.4%       0.0%      12.2%
+    gone                             0.0%       0.3%       2.1%       0.0%       2.4%
+    not judged                       0.1%       0.5%       2.7%       9.5%      12.8%
+    total                           45.8%      15.2%      24.5%      14.5%
+    check, reader pool by their class, census against weighted sample: verbatim 198,220 / 149,654; paraphrase 774,284 / 785,319; lost 1,281,990 / 1,336,807; short 744,517 / 727,232
+    what this study finds for the lines their rule puts in each class (content lines only):
+      their verbatim   ( 52.4% of content lines): same 100.0%, updated   0.0%, changed   0.0%, gone   0.0%
+      their paraphrase ( 16.9% of content lines): same  64.8%, updated  14.3%, changed  19.0%, gone   2.0%
+      their lost       ( 25.0% of content lines): same  31.9%, updated  15.3%, changed  43.2%, gone   9.6%
+      their short      (  5.7% of content lines): same  97.7%, updated   1.1%, changed   0.3%, gone   0.9%
+    what their rule says about the lines this study puts in each outcome:
+      our same    : verbatim  68.2%, paraphrase  14.2%, lost  10.4%, short   7.3%
+      our updated : verbatim   0.0%, paraphrase  38.3%, lost  60.7%, short   1.0%
+      our changed : verbatim   0.0%, paraphrase  22.8%, lost  77.0%, short   0.1%
+      our gone    : verbatim   0.0%, paraphrase  11.9%, lost  86.3%, short   1.8%
+    unweighted sample counts (our roll-up, their class): changed/lost 104; changed/paraphrase 39; changed/short 1; gone/lost 26; gone/paraphrase 3; gone/short 1; not judged/lost 33; not judged/paraphrase 10; not judged/short 88; not judged/verbatim 1; same/lost 82; same/paraphrase 90; same/short 41; same/verbatim 47; updated/lost 39; updated/paraphrase 49; updated/short 1
+
+  period B: 5,680,541 line occurrences (reader-pool rows are weighted sample estimates)
+    share of all lines           verbatim paraphrase       lost      short      total
+    same (script)                   42.1%       0.5%       0.0%       0.7%      43.3%
+    same (reader)                    2.6%       6.9%      10.8%       3.0%      23.4%
+    updated                          0.0%       2.2%       3.9%       0.0%       6.1%
+    changed                          0.0%       2.6%       8.9%       0.0%      11.6%
+    gone                             0.0%       0.3%       4.3%       0.2%       4.8%
+    not judged                       0.2%       0.6%       4.8%       5.2%      10.8%
+    total                           44.9%      13.2%      32.7%       9.2%
+    check, reader pool by their class, census against weighted sample: verbatim 154,432 / 163,871; paraphrase 743,776 / 716,339; lost 1,767,835 / 1,855,261; short 547,753 / 478,325
+    what this study finds for the lines their rule puts in each class (content lines only):
+      their verbatim   ( 50.1% of content lines): same 100.0%, updated   0.0%, changed   0.0%, gone   0.0%
+      their paraphrase ( 14.0% of content lines): same  59.2%, updated  17.4%, changed  21.2%, gone   2.2%
+      their lost       ( 31.3% of content lines): same  38.7%, updated  14.1%, changed  31.9%, gone  15.3%
+      their short      (  4.5% of content lines): same  94.2%, updated   0.0%, changed   0.0%, gone   5.8%
+    what their rule says about the lines this study puts in each outcome:
+      our same    : verbatim  67.0%, paraphrase  11.1%, lost  16.2%, short   5.7%
+      our updated : verbatim   0.0%, paraphrase  35.5%, lost  64.5%, short   0.0%
+      our changed : verbatim   0.0%, paraphrase  22.9%, lost  77.1%, short   0.0%
+      our gone    : verbatim   0.0%, paraphrase   5.8%, lost  89.3%, short   4.9%
+    unweighted sample counts (our roll-up, their class): changed/lost 129; changed/paraphrase 45; gone/lost 54; gone/paraphrase 3; gone/short 4; not judged/lost 64; not judged/paraphrase 10; not judged/short 64; not judged/verbatim 2; same/lost 127; same/paraphrase 88; same/short 26; same/verbatim 39; updated/lost 48; updated/paraphrase 36
+
+  period C: 7,530,155 line occurrences (reader-pool rows are weighted sample estimates)
+    share of all lines           verbatim paraphrase       lost      short      total
+    same (script)                   46.0%       0.5%       0.0%       0.8%      47.3%
+    same (reader)                    3.3%       5.3%      11.6%       1.7%      21.9%
+    updated                          0.0%       1.4%       2.1%       0.0%       3.5%
+    changed                          0.0%       2.6%       8.5%       0.1%      11.1%
+    gone                             0.0%       0.2%       4.5%       0.5%       5.2%
+    not judged                       0.0%       0.2%       3.7%       7.1%      11.0%
+    total                           49.3%      10.2%      30.4%      10.1%
+    check, reader pool by their class, census against weighted sample: verbatim 205,282 / 248,895; paraphrase 909,705 / 729,591; lost 2,160,202 / 2,286,564; short 687,688 / 697,827
+    what this study finds for the lines their rule puts in each class (content lines only):
+      their verbatim   ( 55.4% of content lines): same 100.0%, updated   0.0%, changed   0.0%, gone   0.0%
+      their paraphrase ( 11.2% of content lines): same  57.9%, updated  13.9%, changed  26.1%, gone   2.1%
+      their lost       ( 30.0% of content lines): same  43.5%, updated   7.9%, changed  31.8%, gone  16.9%
+      their short      (  3.4% of content lines): same  82.1%, updated   0.0%, changed   2.1%, gone  15.8%
+    what their rule says about the lines this study puts in each outcome:
+      our same    : verbatim  71.3%, paraphrase   8.3%, lost  16.8%, short   3.5%
+      our updated : verbatim   0.0%, paraphrase  39.6%, lost  60.4%, short   0.0%
+      our changed : verbatim   0.0%, paraphrase  23.3%, lost  76.1%, short   0.6%
+      our gone    : verbatim   0.0%, paraphrase   4.1%, lost  86.9%, short   9.1%
+    unweighted sample counts (our roll-up, their class): changed/lost 148; changed/paraphrase 58; changed/short 2; gone/lost 74; gone/paraphrase 1; gone/short 3; not judged/lost 64; not judged/paraphrase 5; not judged/short 73; same/lost 158; same/paraphrase 98; same/short 20; same/verbatim 36; updated/lost 32; updated/paraphrase 29
+
+  period all: 18,668,007 line occurrences (reader-pool rows are weighted sample estimates)
+    share of all lines           verbatim paraphrase       lost      short      total
+    same (script)                   43.9%       0.6%       0.0%       0.9%      45.4%
+    same (reader)                    2.9%       6.8%      10.0%       2.7%      22.4%
+    updated                          0.0%       1.8%       3.0%       0.0%       4.9%
+    changed                          0.0%       2.7%       8.9%       0.0%      11.6%
+    gone                             0.0%       0.3%       3.7%       0.3%       4.3%
+    not judged                       0.1%       0.4%       3.8%       7.2%      11.5%
+    total                           47.0%      12.6%      29.4%      11.1%
+    check, reader pool by their class, census against weighted sample: verbatim 557,934 / 562,420; paraphrase 2,427,765 / 2,231,248; lost 5,210,027 / 5,478,632; short 1,979,958 / 1,903,383
+    what this study finds for the lines their rule puts in each class (content lines only):
+      their verbatim   ( 52.9% of content lines): same 100.0%, updated   0.0%, changed   0.0%, gone   0.0%
+      their paraphrase ( 13.7% of content lines): same  60.8%, updated  15.1%, changed  22.0%, gone   2.1%
+      their lost       ( 29.0% of content lines): same  39.0%, updated  11.8%, changed  34.6%, gone  14.6%
+      their short      (  4.4% of content lines): same  91.8%, updated   0.4%, changed   0.8%, gone   7.0%
+    what their rule says about the lines this study puts in each outcome:
+      our same    : verbatim  69.1%, paraphrase  10.9%, lost  14.8%, short   5.3%
+      our updated : verbatim   0.0%, paraphrase  37.6%, lost  62.1%, short   0.3%
+      our changed : verbatim   0.0%, paraphrase  23.1%, lost  76.7%, short   0.3%
+      our gone    : verbatim   0.0%, paraphrase   6.0%, lost  87.6%, short   6.4%
+    unweighted sample counts (our roll-up, their class): changed/lost 381; changed/paraphrase 142; changed/short 3; gone/lost 154; gone/paraphrase 7; gone/short 8; not judged/lost 161; not judged/paraphrase 25; not judged/short 225; not judged/verbatim 3; same/lost 367; same/paraphrase 276; same/short 87; same/verbatim 122; updated/lost 119; updated/paraphrase 114; updated/short 1

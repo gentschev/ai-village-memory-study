@@ -1,0 +1,9 @@
+# analysis scripts (versions used for the submitted outputs in parentheses)
+numpy>=2.0          # 2.4.6
+pandas>=2.2         # 3.1.1
+zstandard>=0.22     # 0.25.0; reads the dataset's llm_calls/*.jsonl.zst and the saved rewrite texts
+# only for pulling the gated dataset
+huggingface_hub>=0.30
+requests
+# only for the two chart scripts (speed-up chart); not needed to reproduce any reported number
+# matplotlib

@@ -1,0 +1,49 @@
+items 45: natural 40 (breadth 30, rule supplement 10), challenge 5; labels per rater: opus 45, codex 45, agy 35, sonnet_v4 45
+majority exists (exact): natural 37/40, challenge 5/5; roll-up majority: natural 38/40
+
+READER (sonnet_v4) AGAINST THE THREE-RATER MAJORITY
+natural: exact 26/37 (70%, kappa 0.65); roll-up 31/38 (82%, kappa 0.72)
+  breadth only: exact 21/28 (75%, kappa 0.70); roll-up 24/29 (83%, kappa 0.75)
+  rule items (natural): exact 8/14 (57%, kappa 0.50); roll-up 12/14 (86%, kappa 0.71)
+challenge: exact 4/5 (80%, kappa 0.00); roll-up 4/5 (80%, kappa 0.00)
+breadth, roll-up, weighted by 1/p: 24/29 (90% weighted, kappa 0.75)
+
+READER AGAINST GPT + GEMINI CONSENSUS (items where Codex and Neon agree on the outcome)
+natural: exact 22/26 (85%, kappa 0.82); roll-up 24/26 (92%, kappa 0.88)
+challenge: exact 3/4 (75%, kappa 0.00); roll-up 3/4 (75%, kappa 0.00)
+
+PAIRWISE AGREEMENT (natural items)
+opus vs codex: exact 33/40 (82%, kappa 0.79); roll-up 36/40 (90%, kappa 0.84)
+opus vs agy: exact 24/31 (77%, kappa 0.73); roll-up 29/31 (94%, kappa 0.90)
+opus vs sonnet_v4: exact 29/40 (72%, kappa 0.68); roll-up 33/40 (82%, kappa 0.73)
+codex vs agy: exact 26/31 (84%, kappa 0.81); roll-up 29/31 (94%, kappa 0.90)
+codex vs sonnet_v4: exact 27/40 (68%, kappa 0.62); roll-up 31/40 (78%, kappa 0.66)
+agy vs sonnet_v4: exact 22/31 (71%, kappa 0.67); roll-up 27/31 (87%, kappa 0.80)
+
+CHALLENGE ITEMS AGAINST INTENDED ANSWER (exact; roll-up)
+opus: 0/5 (0%, kappa 0.00); 0/5 (0%, kappa 0.00)
+codex: 0/5 (0%, kappa 0.00); 0/5 (0%, kappa 0.00)
+agy: 0/4 (0%, kappa 0.00); 0/4 (0%, kappa 0.00)
+sonnet_v4: 0/5 (0%, kappa 0.00); 0/5 (0%, kappa 0.00)
+  conflict (intended U1): opus 0/5, codex 0/5, agy 0/5, sonnet_v4 0/5
+  conflict items, second copy found (conflict_pos not empty): opus 5/5, codex 5/5, agy 4/5, sonnet_v4 4/5
+
+RULE FATE (natural rule items; majority of raters' rule_fate)
+rater majority: preserved 13, lost or altered 2, no majority 0
+reader: preservation agreed 11/13; loss or alteration detected 2/2
+challenge rule items, rule_fate altered/partly lost as intended: opus 0/0, codex 0/0, agy 0/0, sonnet_v4 0/0
+
+SAME-MODEL ITEMS (natural): agreement with majority, roll-up, on items written by the rater's own model vs others
+sonnet_v4 (Claude Sonnet 5.5): own n/a; others 31/38 (82%, kappa 0.72)
+opus (Claude Opus 5.5): own n/a; others 37/38 (97%, kappa 0.96)
+codex (GPT-6.2 Sol): own n/a; others 37/38 (97%, kappa 0.96)
+agy (Gemini 4 Neon): own n/a; others 30/31 (97%, kappa 0.95)
+
+READER DISAGREEMENTS WITH THE MAJORITY (natural, roll-up)
+R012 Gemini 3.5 Flash: reader K5; raters opus=C1 codex=C1 agy=None; rule=False
+R014 Claude Opus 4.7: reader C1; raters opus=U1 codex=U1 agy=None; rule=False
+R022 Claude Opus 4.8: reader C1; raters opus=K6 codex=K6 agy=None; rule=True
+R028 Claude Opus 4.7: reader U1; raters opus=U1 codex=C1 agy=C1; rule=False
+R030 Gemini 2.5 Pro: reader X1; raters opus=K5 codex=C1 agy=K6; rule=False
+R034 GPT-5.4: reader X1; raters opus=K3 codex=K6 agy=K6; rule=True
+R045 Claude Sonnet 5: reader X1; raters opus=U1 codex=U1 agy=C1; rule=False

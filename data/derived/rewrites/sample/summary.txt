@@ -1,0 +1,3 @@
+accepted calls 39520; cells 130; breadth allocation 2195
+lines drawn: audit_K1_pool 400, audit_K2 25, audit_K3 25, breadth 2195, screen_R 6999, screen_S 3000
+script stage, all lines: R 10175684, K1 7413848, K3 857402, K2 207344, X1 13729
